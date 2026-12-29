@@ -1,0 +1,71 @@
+/* English Vocabulary Cloze Theme — vocabulary index ledger, scoped to html[data-bank="english"] */
+html[data-bank="english"] {
+  --bg: #f1f4f3;
+  --surface: #fbfdfc;
+  --surface-muted: #e6eded;
+  --surface-hover: #dbe4e4;
+  --border: #d2dddc;
+  --border-strong: #b6c6c4;
+  --text: #14201f;
+  --text-secondary: #3f504e;
+  --text-muted: #546664;
+  --accent: #0d6157;
+  --accent-hover: #094b43;
+  --accent-soft: #dff0ed;
+  --accent-ink: #ffffff;
+  --highlight: #1f5f7a;
+}
+
+html[data-bank="english"][data-theme="dark"] {
+  --bg: #0f1515;
+  --surface: #172020;
+  --surface-muted: #202c2b;
+  --surface-hover: #283736;
+  --border: #2b3a39;
+  --border-strong: #3d4f4d;
+  --text: #e9f2f1;
+  --text-secondary: #b5c7c5;
+  --text-muted: #8da3a0;
+  --accent: #4cc0af;
+  --accent-hover: #67d0c0;
+  --accent-soft: rgba(76, 192, 175, 0.16);
+  --accent-ink: #0b1817;
+  --highlight: #7bb9d8;
+}
+
+html[data-bank="english"] .folio-sheet,
+html[data-bank="english"] .question-card,
+html[data-bank="english"] .result-hero {
+  border-top: 2px solid var(--accent);
+}
+
+.en-sentence {
+  font-family: "Georgia", "Times New Roman", var(--font-serif);
+  font-size: clamp(20px, 2.7vw, 24px);
+  line-height: 1.65;
+  letter-spacing: -0.005em;
+}
+
+.en-option-word {
+  font-family: "Georgia", "Times New Roman", var(--font-sans);
+  font-size: 16.5px;
+  font-weight: 500;
+}
+
+.en-word-tag {
+  font-family: "Georgia", "Times New Roman", serif;
+  font-size: 16px;
+  font-weight: 700;
+  color: var(--accent);
+}
+
+html[data-bank="english"] .blank-slot {
+  border-bottom-width: 1.5px;
+}
+
+@media (max-width: 680px) {
+  .en-sentence {
+    font-size: 18.5px;
+    line-height: 1.6;
+  }
+}

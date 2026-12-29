@@ -1,0 +1,77 @@
+/* Maogai Theme — printed rice-paper exam sheet, scoped to html[data-bank="maogai"] */
+html[data-bank="maogai"] {
+  --bg: #f5f0e6;
+  --surface: #fffcf6;
+  --surface-muted: #ece6da;
+  --surface-hover: #e3dbcc;
+  --border: #ddd4c5;
+  --border-strong: #c4b7a3;
+  --text: #1f1b17;
+  --text-secondary: #4f463d;
+  --text-muted: #665c52;
+  --accent: #9b2c2c;
+  --accent-hover: #7d2222;
+  --accent-soft: #f5e6e5;
+  --accent-ink: #fffaf5;
+  --highlight: #856028;
+}
+
+html[data-bank="maogai"][data-theme="dark"] {
+  --bg: #161311;
+  --surface: #1f1b18;
+  --surface-muted: #2a2521;
+  --surface-hover: #352e29;
+  --border: #39312b;
+  --border-strong: #4e433b;
+  --text: #f2ece3;
+  --text-secondary: #c9beb1;
+  --text-muted: #a69b8e;
+  --accent: #e87b7c;
+  --accent-hover: #f09192;
+  --accent-soft: rgba(232, 123, 124, 0.16);
+  --accent-ink: #1a1111;
+  --highlight: #d4aa6a;
+}
+
+.mg-type-single {
+  background: var(--accent-soft);
+  color: var(--accent);
+}
+
+.mg-type-multi {
+  background: var(--warn-soft);
+  color: var(--warn);
+}
+
+.mg-type-judge {
+  background: var(--ok-soft);
+  color: var(--ok);
+}
+
+.mg-type-fill {
+  background: rgba(133, 96, 40, 0.14);
+  color: var(--highlight);
+}
+
+html[data-bank="maogai"][data-theme="dark"] .mg-type-fill {
+  background: rgba(212, 170, 106, 0.16);
+}
+
+.mg-type-essay {
+  background: var(--surface-muted);
+  color: var(--text-secondary);
+}
+
+html[data-bank="maogai"] .folio-sheet,
+html[data-bank="maogai"] .question-card,
+html[data-bank="maogai"] .result-hero {
+  border-top: 2px solid var(--accent);
+}
+
+html[data-bank="maogai"] .question-stem {
+  letter-spacing: 0.01em;
+}
+
+html[data-bank="maogai"] .browse-stem {
+  font-family: var(--font-serif);
+}

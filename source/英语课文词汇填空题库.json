@@ -1,0 +1,5227 @@
+[
+  {
+    "title": "The school plans to ______ a campaign to reduce food waste.",
+    "options": [
+      "locate",
+      "lengthen",
+      "land",
+      "launch"
+    ],
+    "answer": "D",
+    "explanation": "launch — 发动、发起"
+  },
+  {
+    "title": "Rice and potatoes are ______ foods because they contain large amounts of a complex carbohydrate used by plants to store energy.",
+    "options": [
+      "juicy",
+      "leafy",
+      "starchy",
+      "acidic"
+    ],
+    "answer": "C",
+    "explanation": "starchy — 含淀粉的"
+  },
+  {
+    "title": "The chemical ______ can form when potatoes are fried at high temperatures.",
+    "options": [
+      "acrylamide",
+      "gelatin",
+      "caffeine",
+      "cellulose"
+    ],
+    "answer": "A",
+    "explanation": "acrylamide — 丙烯酰胺"
+  },
+  {
+    "title": "Removing impurities from drinking water is called water ______.",
+    "options": [
+      "purification",
+      "distribution",
+      "consumption",
+      "pollution"
+    ],
+    "answer": "A",
+    "explanation": "purification — 净化"
+  },
+  {
+    "title": "The double helix of ______ carries our genetic information.",
+    "options": [
+      "DNA",
+      "ATP",
+      "PVC",
+      "GDP"
+    ],
+    "answer": "A",
+    "explanation": "DNA — 脱氧核糖核酸"
+  },
+  {
+    "title": "Two hydrogen atoms and one oxygen atom form a water ______.",
+    "options": [
+      "molecule",
+      "crystal",
+      "mixture",
+      "mineral"
+    ],
+    "answer": "A",
+    "explanation": "molecule — 分子"
+  },
+  {
+    "title": "The bubbles show that a chemical ______ is taking place between the vinegar and baking soda.",
+    "options": [
+      "formula",
+      "equation",
+      "symbol",
+      "reaction"
+    ],
+    "answer": "D",
+    "explanation": "reaction — 反应"
+  },
+  {
+    "title": "The browning process named after a French chemist that involves sugars and amino acids is the ______.",
+    "options": [
+      "Maillard reaction",
+      "carbon cycle",
+      "greenhouse effect",
+      "water cycle"
+    ],
+    "answer": "A",
+    "explanation": "Maillard reaction — 美拉德反应"
+  },
+  {
+    "title": "A little lemon juice gives the soup a fresh citrus ______.",
+    "options": [
+      "flavor",
+      "temperature",
+      "texture",
+      "shape"
+    ],
+    "answer": "A",
+    "explanation": "flavor — 味道、风味"
+  },
+  {
+    "title": "Glycine is an ______ that the body uses to build proteins.",
+    "options": [
+      "amino acid",
+      "artificial sweetener",
+      "organic solvent",
+      "essential oil"
+    ],
+    "answer": "A",
+    "explanation": "amino acid — 氨基酸"
+  },
+  {
+    "title": "For breakfast she poured milk over a bowl of crunchy ______.",
+    "options": [
+      "vinegar",
+      "butter",
+      "mustard",
+      "cereal"
+    ],
+    "answer": "D",
+    "explanation": "cereal — 谷类早餐食品"
+  },
+  {
+    "title": "Solar panels ______ sunlight into electricity.",
+    "options": [
+      "transport",
+      "consume",
+      "convert",
+      "divide"
+    ],
+    "answer": "C",
+    "explanation": "convert — 使转变、使转化"
+  },
+  {
+    "title": "Water is a chemical ______ made of hydrogen and oxygen.",
+    "options": [
+      "element",
+      "instrument",
+      "solution",
+      "compound"
+    ],
+    "answer": "D",
+    "explanation": "compound — 化合物、复合物"
+  },
+  {
+    "title": "The egg helps ______ the crumbs together so the cakes hold their shape.",
+    "options": [
+      "wash",
+      "pull",
+      "shake",
+      "bind"
+    ],
+    "answer": "D",
+    "explanation": "bind — 使结合"
+  },
+  {
+    "title": "A change in the DNA sequence of a gene is called a ______.",
+    "options": [
+      "migration",
+      "mutation",
+      "measurement",
+      "membrane"
+    ],
+    "answer": "B",
+    "explanation": "mutation — 突变、变体"
+  },
+  {
+    "title": "The local ______ provides free meals for families in need.",
+    "options": [
+      "charity",
+      "currency",
+      "ceremony",
+      "category"
+    ],
+    "answer": "A",
+    "explanation": "charity — 慈善机构"
+  },
+  {
+    "title": "Cost was the deciding ______ in our choice of hotel.",
+    "options": [
+      "factor",
+      "fraction",
+      "factory",
+      "fiction"
+    ],
+    "answer": "A",
+    "explanation": "factor — 因素"
+  },
+  {
+    "title": "The rules are clearly ______, leaving no room for doubt.",
+    "options": [
+      "defined",
+      "disputed",
+      "hidden",
+      "delayed"
+    ],
+    "answer": "A",
+    "explanation": "defined — 明确的、确定的"
+  },
+  {
+    "title": "The medical term for an excessive buildup of body fat is ______.",
+    "options": [
+      "insomnia",
+      "asthma",
+      "anemia",
+      "obesity"
+    ],
+    "answer": "D",
+    "explanation": "obesity — 肥胖、过度肥胖"
+  },
+  {
+    "title": "The new law had little ______ on prices, which stayed almost unchanged.",
+    "options": [
+      "access",
+      "emphasis",
+      "impact",
+      "income"
+    ],
+    "answer": "C",
+    "explanation": "impact — 影响、作用"
+  },
+  {
+    "title": "Even small changes in rainfall can ______ the size of the harvest.",
+    "options": [
+      "make room for",
+      "lose sight of",
+      "have an impact on",
+      "take part in"
+    ],
+    "answer": "C",
+    "explanation": "have an impact on — 对……有影响"
+  },
+  {
+    "title": "I think the shop takes cards, but I'll bring cash to be ______.",
+    "options": [
+      "on the safe side",
+      "in the spotlight",
+      "out of breath",
+      "under the weather"
+    ],
+    "answer": "A",
+    "explanation": "on the safe side — 为保险起见"
+  },
+  {
+    "title": "The museum limits the painting's ______ to sunlight to prevent fading.",
+    "options": [
+      "expansion",
+      "exposure",
+      "resistance",
+      "entrance"
+    ],
+    "answer": "B",
+    "explanation": "exposure — 暴露、显露"
+  },
+  {
+    "title": "A ______ is a unit used to measure the energy in food.",
+    "options": [
+      "kilogram",
+      "decibel",
+      "calorie",
+      "centimeter"
+    ],
+    "answer": "C",
+    "explanation": "calorie — 卡路里、热量单位"
+  },
+  {
+    "title": "In British English, a single thin fried potato slice from a packet is a ______.",
+    "options": [
+      "biscuit",
+      "dumpling",
+      "crisp",
+      "pancake"
+    ],
+    "answer": "C",
+    "explanation": "crisp — 油炸薯片"
+  },
+  {
+    "title": "The mountain spring is the only ______ of drinking water for the village.",
+    "options": [
+      "sample",
+      "shortage",
+      "source",
+      "surface"
+    ],
+    "answer": "C",
+    "explanation": "source — 来源、出处"
+  },
+  {
+    "title": "To brown the chicken with dry heat, ______ it in the oven.",
+    "options": [
+      "soak",
+      "steam",
+      "boil",
+      "roast"
+    ],
+    "answer": "D",
+    "explanation": "roast — 烤、烘烤"
+  },
+  {
+    "title": "Both runners were determined to ______ the gold medal and win it for their country.",
+    "options": [
+      "give in to",
+      "go for",
+      "run away from",
+      "look back on"
+    ],
+    "answer": "B",
+    "explanation": "go for — 争取、试图得到"
+  },
+  {
+    "title": "The chips were so ______ that I could hear every bite across the room.",
+    "options": [
+      "crispy",
+      "creamy",
+      "tender",
+      "soggy"
+    ],
+    "answer": "A",
+    "explanation": "crispy — 脆的、酥脆的"
+  },
+  {
+    "title": "If you hope to improve, you would ______ about your weak points before the next test.",
+    "options": [
+      "be reluctant to learn",
+      "do well to do something",
+      "be unable to think",
+      "have no reason to care"
+    ],
+    "answer": "B",
+    "explanation": "do well to do something — 最好做某事、做某事很明智"
+  },
+  {
+    "title": "A lighter laptop with a shorter battery life illustrates the ______ between weight and battery life.",
+    "options": [
+      "correlation",
+      "overlap",
+      "trade-off",
+      "agreement"
+    ],
+    "answer": "C",
+    "explanation": "trade-off — 权衡、取舍"
+  },
+  {
+    "title": "Their visits are ______, happening only once every few months.",
+    "options": [
+      "occasional",
+      "constant",
+      "hourly",
+      "daily"
+    ],
+    "answer": "A",
+    "explanation": "occasional — 偶尔的、不经常的"
+  },
+  {
+    "title": "The pasta was ______ because I left it boiling for too long.",
+    "options": [
+      "frozen",
+      "overcooked",
+      "raw",
+      "undercooked"
+    ],
+    "answer": "B",
+    "explanation": "overcooked — 烹煮过度的"
+  },
+  {
+    "title": "An ______ is a biological catalyst that speeds up a chemical reaction.",
+    "options": [
+      "organ",
+      "antibody",
+      "enzyme",
+      "atom"
+    ],
+    "answer": "C",
+    "explanation": "enzyme — 酶"
+  },
+  {
+    "title": "During digestion, enzymes ______ large molecules into smaller ones.",
+    "options": [
+      "pile up",
+      "pack away",
+      "seal off",
+      "break down"
+    ],
+    "answer": "D",
+    "explanation": "break down — 分解"
+  },
+  {
+    "title": "Ordinary table sugar, made of glucose and fructose joined together, is called ______.",
+    "options": [
+      "starch",
+      "maltose",
+      "sucrose",
+      "lactose"
+    ],
+    "answer": "C",
+    "explanation": "sucrose — 蔗糖"
+  },
+  {
+    "title": "The main sugar circulating in human blood is ______.",
+    "options": [
+      "glucose",
+      "ribose",
+      "galactose",
+      "lactose"
+    ],
+    "answer": "A",
+    "explanation": "glucose — 葡萄糖、右旋糖"
+  },
+  {
+    "title": "The sugar commonly called fruit sugar is ______.",
+    "options": [
+      "lactose",
+      "cellulose",
+      "maltose",
+      "fructose"
+    ],
+    "answer": "D",
+    "explanation": "fructose — 果糖、左旋糖"
+  },
+  {
+    "title": "To loosen the tomato skins, ______ the tomatoes briefly in boiling water.",
+    "options": [
+      "freeze",
+      "grill",
+      "peel",
+      "blanch"
+    ],
+    "answer": "D",
+    "explanation": "blanch — 焯、用沸水略煮"
+  },
+  {
+    "title": "A blocked drain can ______ serious flooding after heavy rain.",
+    "options": [
+      "recover from",
+      "depend on",
+      "result in",
+      "protect against"
+    ],
+    "answer": "C",
+    "explanation": "result in — 导致、造成"
+  },
+  {
+    "title": "The name of the amino acid ______ comes from asparagus, the vegetable in which it was first identified.",
+    "options": [
+      "asparagine",
+      "leucine",
+      "alanine",
+      "glycine"
+    ],
+    "answer": "A",
+    "explanation": "asparagine — 天冬酰胺"
+  },
+  {
+    "title": "Claiming that all packaged foods are unhealthy is a ______ statement that ignores many exceptions.",
+    "options": [
+      "sweeping",
+      "precise",
+      "cautious",
+      "detailed"
+    ],
+    "answer": "A",
+    "explanation": "sweeping — 笼统的、过于概括的"
+  },
+  {
+    "title": "Drawing a broad conclusion from a few examples is called making a ______.",
+    "options": [
+      "reservation",
+      "translation",
+      "generalization",
+      "calculation"
+    ],
+    "answer": "C",
+    "explanation": "generalization — 概括、归纳"
+  },
+  {
+    "title": "Flour is the main ______ in this bread recipe.",
+    "options": [
+      "container",
+      "ingredient",
+      "appliance",
+      "utensil"
+    ],
+    "answer": "B",
+    "explanation": "ingredient — 成分、配料"
+  },
+  {
+    "title": "Every new employee must ______ training before starting work.",
+    "options": [
+      "avoid",
+      "overlook",
+      "postpone",
+      "undergo"
+    ],
+    "answer": "D",
+    "explanation": "undergo — 经历、经受"
+  },
+  {
+    "title": "Yeast causes the sugars in the dough to ______, releasing gas that makes it rise.",
+    "options": [
+      "evaporate",
+      "freeze",
+      "harden",
+      "ferment"
+    ],
+    "answer": "D",
+    "explanation": "ferment — 发酵"
+  },
+  {
+    "title": "After a few days in damp soil, the seeds began to ______ and tiny green shoots appeared.",
+    "options": [
+      "shrink",
+      "sprout",
+      "decay",
+      "vanish"
+    ],
+    "answer": "B",
+    "explanation": "sprout — 发芽、抽芽"
+  },
+  {
+    "title": "Beans supply protein, fiber and minerals, making them highly ______.",
+    "options": [
+      "poisonous",
+      "decorative",
+      "expensive",
+      "nutritious"
+    ],
+    "answer": "D",
+    "explanation": "nutritious — 有营养的"
+  },
+  {
+    "title": "The chemical is ______ to plant growth, damaging roots and slowing development.",
+    "options": [
+      "essential",
+      "favorable",
+      "beneficial",
+      "detrimental"
+    ],
+    "answer": "D",
+    "explanation": "detrimental — 有害的、不利的"
+  },
+  {
+    "title": "She cooked apples until soft and mashed them into smooth ______.",
+    "options": [
+      "marmalade",
+      "applesauce",
+      "lemonade",
+      "mayonnaise"
+    ],
+    "answer": "B",
+    "explanation": "applesauce — 苹果酱、苹果泥"
+  },
+  {
+    "title": "The museum keeps the ______ painting in a vault and exhibits a copy.",
+    "options": [
+      "duplicate",
+      "original",
+      "artificial",
+      "latest"
+    ],
+    "answer": "B",
+    "explanation": "original — 最早的、最初的"
+  },
+  {
+    "title": "In the thick fog, I could barely ______ the outline of a distant ship.",
+    "options": [
+      "polish",
+      "design",
+      "manufacture",
+      "discern"
+    ],
+    "answer": "D",
+    "explanation": "discern — 识别、了解"
+  },
+  {
+    "title": "Although the twins look alike, they have quite ______ personalities, one shy and the other outgoing.",
+    "options": [
+      "distinct",
+      "uniform",
+      "identical",
+      "interchangeable"
+    ],
+    "answer": "A",
+    "explanation": "distinct — 截然不同的、可清楚区分的"
+  },
+  {
+    "title": "Please ______ the date on the label so you remember when the milk expires.",
+    "options": [
+      "take pride in",
+      "take note of",
+      "make fun of",
+      "lose track of"
+    ],
+    "answer": "B",
+    "explanation": "take note of — 注意、留意"
+  },
+  {
+    "title": "She pushed a shopping ______ full of groceries down the supermarket aisle.",
+    "options": [
+      "coupon",
+      "list",
+      "cart",
+      "receipt"
+    ],
+    "answer": "C",
+    "explanation": "cart — 购物手推车"
+  },
+  {
+    "title": "The vegetables were ______ processed, with only a quick wash before packing.",
+    "options": [
+      "repeatedly",
+      "minimally",
+      "heavily",
+      "extensively"
+    ],
+    "answer": "B",
+    "explanation": "minimally — 极少地、最低限度地"
+  },
+  {
+    "title": "An apple in its natural state is an example of a ______.",
+    "options": [
+      "dietary supplement",
+      "whole food",
+      "food additive",
+      "soft drink"
+    ],
+    "answer": "B",
+    "explanation": "whole food — 天然食品、全营养食物"
+  },
+  {
+    "title": "Airtight packaging can extend the ______ of bread by keeping it fresh longer.",
+    "options": [
+      "serving size",
+      "cooking time",
+      "shelf life",
+      "price tag"
+    ],
+    "answer": "C",
+    "explanation": "shelf life — 保质期、储藏寿命"
+  },
+  {
+    "title": "The ______ machine removes air from each bag before closing it tightly.",
+    "options": [
+      "fruit-sorting",
+      "vacuum-sealing",
+      "label-printing",
+      "water-cooling"
+    ],
+    "answer": "B",
+    "explanation": "vacuum-sealing — 真空封装的"
+  },
+  {
+    "title": "The twelve months together ______ a calendar year.",
+    "options": [
+      "make up",
+      "run into",
+      "wait for",
+      "turn down"
+    ],
+    "answer": "A",
+    "explanation": "make up — 构成、组成"
+  },
+  {
+    "title": "With the bridge closed, our only ______ was to take the ferry.",
+    "options": [
+      "opinion",
+      "option",
+      "obstacle",
+      "outcome"
+    ],
+    "answer": "B",
+    "explanation": "option — 可供选择的办法"
+  },
+  {
+    "title": "A pinch of salt can ______ the flavor of a bland soup.",
+    "options": [
+      "erase",
+      "conceal",
+      "measure",
+      "enhance"
+    ],
+    "answer": "D",
+    "explanation": "enhance — 提高、增强"
+  },
+  {
+    "title": "The small green fruit pressed to make a popular Mediterranean cooking oil is the ______.",
+    "options": [
+      "apricot",
+      "olive",
+      "onion",
+      "almond"
+    ],
+    "answer": "B",
+    "explanation": "olive — 橄榄"
+  },
+  {
+    "title": "Online orders ______ nearly half of our total sales.",
+    "options": [
+      "look into",
+      "account for",
+      "apply for",
+      "hand over"
+    ],
+    "answer": "B",
+    "explanation": "account for — 占一定数量或比例"
+  },
+  {
+    "title": "These books ______ three broad categories based on their subject matter.",
+    "options": [
+      "stand for",
+      "fall into",
+      "break out of",
+      "look after"
+    ],
+    "answer": "B",
+    "explanation": "fall into — 属于、归入"
+  },
+  {
+    "title": "A snack made mostly from industrial additives and refined extracts is often classified as ______.",
+    "options": [
+      "ultra-processed",
+      "farm-fresh",
+      "homegrown",
+      "freshly picked"
+    ],
+    "answer": "A",
+    "explanation": "ultra-processed — 超加工的、过分加工的"
+  },
+  {
+    "title": "The flour was ______ with extra vitamins and minerals to improve its nutritional value.",
+    "options": [
+      "replaced",
+      "compared",
+      "enriched",
+      "diluted"
+    ],
+    "answer": "C",
+    "explanation": "enriched — 营养强化的"
+  },
+  {
+    "title": "They boiled maple sap down to a thick, sweet ______.",
+    "options": [
+      "crust",
+      "crystal",
+      "syrup",
+      "powder"
+    ],
+    "answer": "C",
+    "explanation": "syrup — 糖浆"
+  },
+  {
+    "title": "A few drops of red food ______ turned the icing pink.",
+    "options": [
+      "packaging",
+      "seasoning",
+      "storage",
+      "coloring"
+    ],
+    "answer": "D",
+    "explanation": "coloring — 食用色素、着色剂"
+  },
+  {
+    "title": "The scientists spent months developing a new ______ of the cream with a better balance of ingredients.",
+    "options": [
+      "shipment",
+      "advertisement",
+      "formulation",
+      "photograph"
+    ],
+    "answer": "C",
+    "explanation": "formulation — 配制、制剂"
+  },
+  {
+    "title": "The five musicians are known ______ as the River Band.",
+    "options": [
+      "individually",
+      "collectively",
+      "separately",
+      "privately"
+    ],
+    "answer": "B",
+    "explanation": "collectively — 集体地、共同地"
+  },
+  {
+    "title": "Oranges are a good source of ______ C.",
+    "options": [
+      "vitamin",
+      "fiber",
+      "nutrient",
+      "mineral"
+    ],
+    "answer": "A",
+    "explanation": "vitamin — 维生素"
+  },
+  {
+    "title": "Persistently high blood pressure is known as ______.",
+    "options": [
+      "hypertension",
+      "hypotension",
+      "arthritis",
+      "bronchitis"
+    ],
+    "answer": "A",
+    "explanation": "hypertension — 高血压"
+  },
+  {
+    "title": "The disease in which the body cannot properly regulate blood sugar because of problems with insulin is ______.",
+    "options": [
+      "pneumonia",
+      "measles",
+      "diabetes",
+      "influenza"
+    ],
+    "answer": "C",
+    "explanation": "diabetes — 糖尿病"
+  },
+  {
+    "title": "She opened a can of lemon ______ and watched the bubbles rise.",
+    "options": [
+      "broth",
+      "milk",
+      "tea",
+      "soda"
+    ],
+    "answer": "D",
+    "explanation": "soda — 苏打水、汽水"
+  },
+  {
+    "title": "The milk was dried and ground into a fine dust, then sold as ______ milk.",
+    "options": [
+      "powdered",
+      "liquid",
+      "fresh",
+      "condensed"
+    ],
+    "answer": "A",
+    "explanation": "powdered — 粉状的"
+  },
+  {
+    "title": "The onion rings were ______ in a large pot of hot oil until golden.",
+    "options": [
+      "deep-fried",
+      "slow-cooked",
+      "oven-baked",
+      "sun-dried"
+    ],
+    "answer": "A",
+    "explanation": "deep-fried — 油炸的"
+  },
+  {
+    "title": "The restaurant serves traditional local ______, including soups and fresh bread.",
+    "options": [
+      "fare",
+      "clothing",
+      "furniture",
+      "scenery"
+    ],
+    "answer": "A",
+    "explanation": "fare — 饮食、饭菜"
+  },
+  {
+    "title": "Brown rice is a ______ because it still contains the bran, germ and endosperm.",
+    "options": [
+      "refined sweetener",
+      "whole grain",
+      "dairy product",
+      "root vegetable"
+    ],
+    "answer": "B",
+    "explanation": "whole grain — 天然全谷物"
+  },
+  {
+    "title": "The dry soil quickly absorbed the ______ from last night's rain.",
+    "options": [
+      "moisture",
+      "shadow",
+      "noise",
+      "sunshine"
+    ],
+    "answer": "A",
+    "explanation": "moisture — 水分、湿气"
+  },
+  {
+    "title": "The storm caused only ______ damage, just a few broken branches.",
+    "options": [
+      "widespread",
+      "severe",
+      "extensive",
+      "minimal"
+    ],
+    "answer": "D",
+    "explanation": "minimal — 极少的、最低限度的"
+  },
+  {
+    "title": "A long chain of amino acids folds into a ______ such as hemoglobin.",
+    "options": [
+      "protein",
+      "lipid",
+      "carbohydrate",
+      "mineral"
+    ],
+    "answer": "A",
+    "explanation": "protein — 蛋白质"
+  },
+  {
+    "title": "The French education minister met her German ______, who holds the same office in Berlin.",
+    "options": [
+      "ancestor",
+      "counterpart",
+      "apprentice",
+      "competitor"
+    ],
+    "answer": "B",
+    "explanation": "counterpart — 地位或作用相当的人或物"
+  },
+  {
+    "title": "A live microorganism that benefits its host when consumed in adequate amounts is called a ______.",
+    "options": [
+      "probiotic",
+      "preservative",
+      "pollutant",
+      "pesticide"
+    ],
+    "answer": "A",
+    "explanation": "probiotic — 益生菌、益生素"
+  },
+  {
+    "title": "The spicy Korean side dish made from fermented cabbage is called ______.",
+    "options": [
+      "hummus",
+      "tofu",
+      "kimchi",
+      "sushi"
+    ],
+    "answer": "C",
+    "explanation": "kimchi — 朝鲜泡菜"
+  },
+  {
+    "title": "After recovering, the animals were ______ to the same virus and could no longer be infected by it.",
+    "options": [
+      "sensitive",
+      "immune",
+      "exposed",
+      "vulnerable"
+    ],
+    "answer": "B",
+    "explanation": "immune — 有免疫力的、不受影响的"
+  },
+  {
+    "title": "The network of cells that defends the body against infection is called ______.",
+    "options": [
+      "the solar system",
+      "the transport network",
+      "the food chain",
+      "the immune system"
+    ],
+    "answer": "D",
+    "explanation": "the immune system — 免疫系统"
+  },
+  {
+    "title": "A short rest helped ______ the tension in her shoulders, and she felt better.",
+    "options": [
+      "intensify",
+      "prolong",
+      "cause",
+      "relieve"
+    ],
+    "answer": "D",
+    "explanation": "relieve — 减轻、缓解"
+  },
+  {
+    "title": "Difficulty passing stools is a common sign of ______.",
+    "options": [
+      "deafness",
+      "nearsightedness",
+      "constipation",
+      "baldness"
+    ],
+    "answer": "C",
+    "explanation": "constipation — 便秘"
+  },
+  {
+    "title": "HDL and LDL are often called the good and bad types of ______.",
+    "options": [
+      "sodium",
+      "calcium",
+      "oxygen",
+      "cholesterol"
+    ],
+    "answer": "D",
+    "explanation": "cholesterol — 胆固醇"
+  },
+  {
+    "title": "Disorders affecting the brain and nerves are described as ______.",
+    "options": [
+      "financial",
+      "neurological",
+      "dental",
+      "agricultural"
+    ],
+    "answer": "B",
+    "explanation": "neurological — 神经系统的、神经学的"
+  },
+  {
+    "title": "A condition that interferes with normal sleep is called a sleep ______.",
+    "options": [
+      "pattern",
+      "schedule",
+      "disorder",
+      "routine"
+    ],
+    "answer": "C",
+    "explanation": "disorder — 身体或精神机能失调、紊乱"
+  },
+  {
+    "title": "Unopened canned beans are ______, so they can be stored for months without refrigeration.",
+    "options": [
+      "freshly harvested",
+      "shelf-stable",
+      "highly perishable",
+      "short-lived"
+    ],
+    "answer": "B",
+    "explanation": "shelf-stable — 可在常温下长期保存的"
+  },
+  {
+    "title": "Dairies ______ milk by heating it briefly to a controlled temperature to destroy harmful bacteria.",
+    "options": [
+      "sweeten",
+      "package",
+      "pasteurize",
+      "refrigerate"
+    ],
+    "answer": "C",
+    "explanation": "pasteurize — 用巴氏消毒法消毒"
+  },
+  {
+    "title": "An insulated bottle helps the water ______ its heat for hours.",
+    "options": [
+      "release",
+      "lose",
+      "retain",
+      "waste"
+    ],
+    "answer": "C",
+    "explanation": "retain — 保留、保存"
+  },
+  {
+    "title": "Without water, the leaves began to ______ and hang limply from the stem.",
+    "options": [
+      "wither",
+      "multiply",
+      "flourish",
+      "bloom"
+    ],
+    "answer": "A",
+    "explanation": "wither — 枯萎、凋谢"
+  },
+  {
+    "title": "The table gives a side-by-side ______ of the prices at three stores.",
+    "options": [
+      "composition",
+      "comparison",
+      "correction",
+      "collection"
+    ],
+    "answer": "B",
+    "explanation": "comparison — 比较、对照"
+  },
+  {
+    "title": "The debate was billed as tradition ______ innovation, with one team defending each side.",
+    "options": [
+      "throughout",
+      "beyond",
+      "beneath",
+      "versus"
+    ],
+    "answer": "D",
+    "explanation": "versus — 与……相比、与……相对"
+  },
+  {
+    "title": "Sales doubled this year ______ last year's figures.",
+    "options": [
+      "in exchange for",
+      "regardless of",
+      "in return for",
+      "compared with"
+    ],
+    "answer": "D",
+    "explanation": "compared with — 与……比较、与……对照"
+  },
+  {
+    "title": "We ______ spare parts in our warehouse so repairs can be made immediately.",
+    "options": [
+      "borrow",
+      "stock",
+      "discard",
+      "export"
+    ],
+    "answer": "B",
+    "explanation": "stock — 储备、备货"
+  },
+  {
+    "title": "If you want to ______ that keeps for months, buy several extra bags of rice.",
+    "options": [
+      "cut down on something",
+      "run out of something",
+      "stock up on something",
+      "get rid of something"
+    ],
+    "answer": "C",
+    "explanation": "stock up on something — 充分储备某物、贮存某物"
+  },
+  {
+    "title": "We can ______ the custom back to a festival held centuries ago.",
+    "options": [
+      "trade",
+      "transfer",
+      "trap",
+      "trace"
+    ],
+    "answer": "D",
+    "explanation": "trace — 追溯、追查"
+  },
+  {
+    "title": "Trust is the ______ on which lasting friendships are built.",
+    "options": [
+      "conclusion",
+      "ceiling",
+      "decoration",
+      "foundation"
+    ],
+    "answer": "D",
+    "explanation": "foundation — 基础"
+  },
+  {
+    "title": "The new laptop is thinner than its ______, the model it replaced.",
+    "options": [
+      "customer",
+      "successor",
+      "accessory",
+      "predecessor"
+    ],
+    "answer": "D",
+    "explanation": "predecessor — 前身、前任"
+  },
+  {
+    "title": "Each point where several branches of a network meet is a ______.",
+    "options": [
+      "gap",
+      "route",
+      "node",
+      "code"
+    ],
+    "answer": "C",
+    "explanation": "node — 节点、交点"
+  },
+  {
+    "title": "A network ______ sets the rules computers follow when exchanging data.",
+    "options": [
+      "portrait",
+      "protocol",
+      "password",
+      "processor"
+    ],
+    "answer": "B",
+    "explanation": "protocol — 通信协议"
+  },
+  {
+    "title": "Cloud ______ allows people to process data on remote servers.",
+    "options": [
+      "computing",
+      "commuting",
+      "printing",
+      "forecasting"
+    ],
+    "answer": "A",
+    "explanation": "computing — 计算、信息处理技术"
+  },
+  {
+    "title": "A ______ network divides its service area into small regions called cells.",
+    "options": [
+      "drainage",
+      "cellular",
+      "railway",
+      "postal"
+    ],
+    "answer": "B",
+    "explanation": "cellular — 蜂窝式通信的"
+  },
+  {
+    "title": "The cave is ______ dark because sunlight never reaches it.",
+    "options": [
+      "perpetually",
+      "temporarily",
+      "occasionally",
+      "briefly"
+    ],
+    "answer": "A",
+    "explanation": "perpetually — 长久地、永久地"
+  },
+  {
+    "title": "Switch your camera to night ______ before taking photos in low light.",
+    "options": [
+      "mold",
+      "mood",
+      "mode",
+      "motion"
+    ],
+    "answer": "C",
+    "explanation": "mode — 模式、方式"
+  },
+  {
+    "title": "The smell was so ______ that it reached every corner of the building.",
+    "options": [
+      "pervasive",
+      "rare",
+      "faint",
+      "localized"
+    ],
+    "answer": "A",
+    "explanation": "pervasive — 遍布的、无处不在的"
+  },
+  {
+    "title": "Although the author used two names, the records prove that the two writers were ______.",
+    "options": [
+      "complete strangers",
+      "one and the same",
+      "entirely unrelated",
+      "different people"
+    ],
+    "answer": "B",
+    "explanation": "one and the same — 同一个、完全一样的"
+  },
+  {
+    "title": "The new tower extends mobile phone ______ to previously unreachable villages.",
+    "options": [
+      "production",
+      "coverage",
+      "ownership",
+      "capacity"
+    ],
+    "answer": "B",
+    "explanation": "coverage — 覆盖范围、覆盖量"
+  },
+  {
+    "title": "Farmers form the ______ of the local economy, supporting nearly every other business.",
+    "options": [
+      "boundary",
+      "burden",
+      "backbone",
+      "margin"
+    ],
+    "answer": "C",
+    "explanation": "backbone — 支柱、骨干"
+  },
+  {
+    "title": "The antenna can ______ radio signals over long distances.",
+    "options": [
+      "transmit",
+      "calculate",
+      "translate",
+      "absorb"
+    ],
+    "answer": "A",
+    "explanation": "transmit — 传送、发送"
+  },
+  {
+    "title": "She set a new track record by running at a ______ pace.",
+    "options": [
+      "blistering",
+      "sluggish",
+      "moderate",
+      "leisurely"
+    ],
+    "answer": "A",
+    "explanation": "blistering — 极快的"
+  },
+  {
+    "title": "The English ______ of the French word bonjour is hello.",
+    "options": [
+      "equivalent",
+      "pronunciation",
+      "origin",
+      "alphabet"
+    ],
+    "answer": "A",
+    "explanation": "equivalent — 等同物、对应物"
+  },
+  {
+    "title": "The player uses a blue-violet laser to read high-definition movies from a ______.",
+    "options": [
+      "vinyl record",
+      "cassette tape",
+      "floppy disk",
+      "Blu-ray disc"
+    ],
+    "answer": "D",
+    "explanation": "Blu-ray disc — 蓝光光盘"
+  },
+  {
+    "title": "The photographer captured the brief ______ of an eye as the eyelid closed and opened.",
+    "options": [
+      "width",
+      "shape",
+      "blink",
+      "color"
+    ],
+    "answer": "C",
+    "explanation": "blink — 眨眼"
+  },
+  {
+    "title": "The magician made the coin disappear ______, faster than anyone could follow.",
+    "options": [
+      "over many years",
+      "in the blink of an eye",
+      "in several stages",
+      "at a slow pace"
+    ],
+    "answer": "B",
+    "explanation": "in the blink of an eye — 眨眼间、很快"
+  },
+  {
+    "title": "Working from home was once unusual here, but now it is the ______.",
+    "options": [
+      "rarity",
+      "norm",
+      "anomaly",
+      "novelty"
+    ],
+    "answer": "B",
+    "explanation": "norm — 标准、常规"
+  },
+  {
+    "title": "Years of cooperation helped the two towns ______ a lasting partnership.",
+    "options": [
+      "abandon",
+      "forge",
+      "weaken",
+      "postpone"
+    ],
+    "answer": "B",
+    "explanation": "forge — 建立、缔造"
+  },
+  {
+    "title": "The surgeon placed a small electronic ______ under the skin.",
+    "options": [
+      "appointment",
+      "operation",
+      "implant",
+      "instruction"
+    ],
+    "answer": "C",
+    "explanation": "implant — 植入物"
+  },
+  {
+    "title": "The phone's cracked ______ made it hard to read messages.",
+    "options": [
+      "battery",
+      "display",
+      "speaker",
+      "microphone"
+    ],
+    "answer": "B",
+    "explanation": "display — 显示屏"
+  },
+  {
+    "title": "By refusing to use stolen work, she acted ______ even though it cost her the prize.",
+    "options": [
+      "dishonestly",
+      "selfishly",
+      "ethically",
+      "illegally"
+    ],
+    "answer": "C",
+    "explanation": "ethically — 合乎道德地"
+  },
+  {
+    "title": "Press the green button to ______ the machine and start the motor.",
+    "options": [
+      "disconnect",
+      "disable",
+      "activate",
+      "dismantle"
+    ],
+    "answer": "C",
+    "explanation": "activate — 激活、使运作"
+  },
+  {
+    "title": "A transparent ______ adds street names on top of the map.",
+    "options": [
+      "outline",
+      "undertone",
+      "overlay",
+      "envelope"
+    ],
+    "answer": "C",
+    "explanation": "overlay — 覆盖物、叠加层"
+  },
+  {
+    "title": "The server was overloaded by the sheer ______ of requests, more than a million per second.",
+    "options": [
+      "vocabulary",
+      "volume",
+      "validity",
+      "velocity"
+    ],
+    "answer": "B",
+    "explanation": "volume — 总量、数量"
+  },
+  {
+    "title": "With seconds to spare, I had just enough time to ______ my coat and rush out.",
+    "options": [
+      "grab",
+      "sew",
+      "knit",
+      "manufacture"
+    ],
+    "answer": "A",
+    "explanation": "grab — 匆忙拿取"
+  },
+  {
+    "title": "We had only ten minutes for lunch, so we stopped to ______ at a sandwich shop.",
+    "options": [
+      "take a long nap",
+      "attend a lecture",
+      "cook a full banquet",
+      "grab a bite to eat"
+    ],
+    "answer": "D",
+    "explanation": "grab a bite to eat — 简单吃点东西"
+  },
+  {
+    "title": "Our ______ owns the apartment we rent and collects the rent each month.",
+    "options": [
+      "guest",
+      "landlord",
+      "tenant",
+      "passenger"
+    ],
+    "answer": "B",
+    "explanation": "landlord — 房东"
+  },
+  {
+    "title": "You proposed an outdoor concert, but ______ it rains that evening?",
+    "options": [
+      "what if",
+      "how many",
+      "how often",
+      "what kind"
+    ],
+    "answer": "A",
+    "explanation": "what if — 如果……会怎样"
+  },
+  {
+    "title": "Can we ______ seats so you get my window seat and I get your aisle seat?",
+    "options": [
+      "repair",
+      "swap",
+      "remove",
+      "reserve"
+    ],
+    "answer": "B",
+    "explanation": "swap — 交换"
+  },
+  {
+    "title": "Workers use a metal link to ______ the two train cars together.",
+    "options": [
+      "detach",
+      "couple",
+      "divide",
+      "disconnect"
+    ],
+    "answer": "B",
+    "explanation": "couple — 连接、结合"
+  },
+  {
+    "title": "Strong winds ______ heavy rain made driving particularly dangerous.",
+    "options": [
+      "instead of",
+      "coupled with",
+      "apart from",
+      "in place of"
+    ],
+    "answer": "B",
+    "explanation": "coupled with — 加上、与……结合"
+  },
+  {
+    "title": "She closed the curtains for ______ so nobody outside could see in.",
+    "options": [
+      "publicity",
+      "privacy",
+      "permission",
+      "popularity"
+    ],
+    "answer": "B",
+    "explanation": "privacy — 隐私"
+  },
+  {
+    "title": "Modern storage devices have made floppy disks largely ______, and few people use them now.",
+    "options": [
+      "fashionable",
+      "advanced",
+      "obsolete",
+      "essential"
+    ],
+    "answer": "C",
+    "explanation": "obsolete — 过时的、废弃的"
+  },
+  {
+    "title": "The processor can ______ millions of instructions per second.",
+    "options": [
+      "exhibit",
+      "execute",
+      "excuse",
+      "explain"
+    ],
+    "answer": "B",
+    "explanation": "execute — 执行计算机指令"
+  },
+  {
+    "title": "Facial ______ software identifies a person by matching their face to a stored image.",
+    "options": [
+      "expression",
+      "recognition",
+      "animation",
+      "surgery"
+    ],
+    "answer": "B",
+    "explanation": "recognition — 识别、认出"
+  },
+  {
+    "title": "The empty house felt ______, as if unseen eyes were watching me.",
+    "options": [
+      "welcoming",
+      "cheerful",
+      "cozy",
+      "creepy"
+    ],
+    "answer": "D",
+    "explanation": "creepy — 令人毛骨悚然的"
+  },
+  {
+    "title": "The fairy tale ends when the ______ queen is punished for her cruelty.",
+    "options": [
+      "wicked",
+      "merciful",
+      "kindhearted",
+      "generous"
+    ],
+    "answer": "A",
+    "explanation": "wicked — 邪恶的、极坏的"
+  },
+  {
+    "title": "The supposedly priceless paintings may ______ to be cheap copies after all.",
+    "options": [
+      "turn out",
+      "set aside",
+      "look forward",
+      "give way"
+    ],
+    "answer": "A",
+    "explanation": "turn out — 结果是、证明是"
+  },
+  {
+    "title": "The campaign changed public ______ of cycling from a risky hobby to a practical way to travel.",
+    "options": [
+      "perception",
+      "possession",
+      "prescription",
+      "permission"
+    ],
+    "answer": "A",
+    "explanation": "perception — 认知、看法"
+  },
+  {
+    "title": "Detroit became famous for its ______ industry, producing millions of cars.",
+    "options": [
+      "audio",
+      "textile",
+      "auto",
+      "aviation"
+    ],
+    "answer": "C",
+    "explanation": "auto — 汽车"
+  },
+  {
+    "title": "A person who travels from home to work by train every day is a ______.",
+    "options": [
+      "commuter",
+      "tourist",
+      "pedestrian",
+      "conductor"
+    ],
+    "answer": "A",
+    "explanation": "commuter — 通勤者"
+  },
+  {
+    "title": "I could hear the refrigerator motor ______ softly in the quiet kitchen.",
+    "options": [
+      "hum",
+      "sing",
+      "whistle",
+      "whisper"
+    ],
+    "answer": "A",
+    "explanation": "hum — 发出嗡嗡声"
+  },
+  {
+    "title": "A vision of a perfect society without any conflict may sound ______ and impossible to achieve.",
+    "options": [
+      "historical",
+      "ordinary",
+      "practical",
+      "Utopian"
+    ],
+    "answer": "D",
+    "explanation": "Utopian — 乌托邦式的、空想的"
+  },
+  {
+    "title": "With the first buds appearing, spring is clearly ______.",
+    "options": [
+      "nowhere in sight",
+      "out of the question",
+      "on the horizon",
+      "a thing of the past"
+    ],
+    "answer": "C",
+    "explanation": "on the horizon — 即将来临"
+  },
+  {
+    "title": "Hotels and restaurants belong to the service ______ of the economy.",
+    "options": [
+      "sequence",
+      "sector",
+      "session",
+      "section"
+    ],
+    "answer": "B",
+    "explanation": "sector — 行业、领域"
+  },
+  {
+    "title": "To create alternating levels, ______ the pasta sheets and sauce in a baking dish.",
+    "options": [
+      "layer",
+      "stir",
+      "blend",
+      "dissolve"
+    ],
+    "answer": "A",
+    "explanation": "layer — 分层放置、叠放"
+  },
+  {
+    "title": "Despite calls for reform, the company took a ______ approach and changed nothing.",
+    "options": [
+      "forward-looking",
+      "wide-ranging",
+      "groundbreaking",
+      "business-as-usual"
+    ],
+    "answer": "D",
+    "explanation": "business-as-usual — 一切照常的"
+  },
+  {
+    "title": "In the worst-case ______, all three roads could close at once.",
+    "options": [
+      "scenario",
+      "schedule",
+      "scenery",
+      "screen"
+    ],
+    "answer": "A",
+    "explanation": "scenario — 设想、可能的情况"
+  },
+  {
+    "title": "Researchers use computers to ______ traffic patterns before building new roads.",
+    "options": [
+      "ignore",
+      "model",
+      "memorize",
+      "overlook"
+    ],
+    "answer": "B",
+    "explanation": "model — 模拟"
+  },
+  {
+    "title": "These trees reach ______ after ten years, when they are fully grown.",
+    "options": [
+      "infancy",
+      "extinction",
+      "departure",
+      "maturity"
+    ],
+    "answer": "D",
+    "explanation": "maturity — 成熟、成熟期"
+  },
+  {
+    "title": "As ______ of the institute, she shares leadership equally with another director.",
+    "options": [
+      "intern",
+      "visitor",
+      "co-director",
+      "assistant"
+    ],
+    "answer": "C",
+    "explanation": "co-director — 联合主任、共同负责人"
+  },
+  {
+    "title": "It took an hour to ______ how the puzzle worked, but I finally understood it.",
+    "options": [
+      "look after",
+      "put off",
+      "give up",
+      "figure out"
+    ],
+    "answer": "D",
+    "explanation": "figure out — 理解、想出"
+  },
+  {
+    "title": "The discount is designed to ______ sales by attracting more buyers.",
+    "options": [
+      "restrict",
+      "boost",
+      "reduce",
+      "prevent"
+    ],
+    "answer": "B",
+    "explanation": "boost — 促进、提高"
+  },
+  {
+    "title": "Once the railway was ______, electric trains could draw power from overhead wires.",
+    "options": [
+      "abandoned",
+      "electrified",
+      "buried",
+      "narrowed"
+    ],
+    "answer": "B",
+    "explanation": "electrified — 电气化的"
+  },
+  {
+    "title": "This charger has two flat pins and can ______ a matching wall socket.",
+    "options": [
+      "pull away from",
+      "plug into",
+      "walk past",
+      "switch off"
+    ],
+    "answer": "B",
+    "explanation": "plug into — 插入电源、接入"
+  },
+  {
+    "title": "The power ______ carries electricity from generating stations to homes.",
+    "options": [
+      "generator",
+      "meter",
+      "grid",
+      "outlet"
+    ],
+    "answer": "C",
+    "explanation": "grid — 电网、系统网络"
+  },
+  {
+    "title": "The doors open ______ when someone approaches, without anyone pressing a button.",
+    "options": [
+      "automatically",
+      "reluctantly",
+      "manually",
+      "accidentally"
+    ],
+    "answer": "A",
+    "explanation": "automatically — 自动地"
+  },
+  {
+    "title": "Forestry is ______ when trees grow back as fast as they are harvested and ecosystems remain healthy.",
+    "options": [
+      "temporary",
+      "wasteful",
+      "sustainable",
+      "destructive"
+    ],
+    "answer": "C",
+    "explanation": "sustainable — 可持续的、不破坏环境的"
+  },
+  {
+    "title": "Use the front wheel to ______ the bicycle around the bend.",
+    "options": [
+      "store",
+      "steer",
+      "fold",
+      "weigh"
+    ],
+    "answer": "B",
+    "explanation": "steer — 引导、控制方向"
+  },
+  {
+    "title": "Costs fell ______, dropping by more than half in a single year.",
+    "options": [
+      "substantially",
+      "marginally",
+      "slightly",
+      "imperceptibly"
+    ],
+    "answer": "A",
+    "explanation": "substantially — 大幅度地、非常"
+  },
+  {
+    "title": "The successful design was a ______ of two ideas brought together in one product.",
+    "options": [
+      "combination",
+      "rejection",
+      "separation",
+      "removal"
+    ],
+    "answer": "A",
+    "explanation": "combination — 联合、结合"
+  },
+  {
+    "title": "Wind turbines use moving air to ______ electricity.",
+    "options": [
+      "waste",
+      "conserve",
+      "generate",
+      "consume"
+    ],
+    "answer": "C",
+    "explanation": "generate — 产生、引起"
+  },
+  {
+    "title": "One billion metric tons equals one ______.",
+    "options": [
+      "gigaton",
+      "kilogram",
+      "megaton",
+      "milligram"
+    ],
+    "answer": "A",
+    "explanation": "gigaton — 十亿吨"
+  },
+  {
+    "title": "A score of 99 would ______ the previous record of 98.",
+    "options": [
+      "approach",
+      "surpass",
+      "match",
+      "equal"
+    ],
+    "answer": "B",
+    "explanation": "surpass — 超过、胜过"
+  },
+  {
+    "title": "The factory will ______ permanently next month, ending all production.",
+    "options": [
+      "open up",
+      "speed up",
+      "shut down",
+      "carry on"
+    ],
+    "answer": "C",
+    "explanation": "shut down — 关闭、停业"
+  },
+  {
+    "title": "A ______ power station burns coal to produce electricity.",
+    "options": [
+      "coal-fired",
+      "solar-powered",
+      "gas-fired",
+      "wind-powered"
+    ],
+    "answer": "A",
+    "explanation": "coal-fired — 燃煤的"
+  },
+  {
+    "title": "A sudden airport closure could ______ all our travel plans, forcing us to start again.",
+    "options": [
+      "upend",
+      "finalize",
+      "confirm",
+      "simplify"
+    ],
+    "answer": "A",
+    "explanation": "upend — 颠覆、彻底打乱"
+  },
+  {
+    "title": "Her emotional ______ to her childhood home made it painful to sell.",
+    "options": [
+      "indifference",
+      "objection",
+      "attachment",
+      "resistance"
+    ],
+    "answer": "C",
+    "explanation": "attachment — 依恋、喜爱"
+  },
+  {
+    "title": "Each runner received an ______ training plan designed for that runner alone.",
+    "options": [
+      "shared",
+      "collective",
+      "individual",
+      "identical"
+    ],
+    "answer": "C",
+    "explanation": "individual — 个人的"
+  },
+  {
+    "title": "The editors decided to ______ the new material into the next edition.",
+    "options": [
+      "erase",
+      "incorporate",
+      "withdraw",
+      "exclude"
+    ],
+    "answer": "B",
+    "explanation": "incorporate — 纳入、合并"
+  },
+  {
+    "title": "Our city's public ______ system includes buses, trams and underground trains.",
+    "options": [
+      "health",
+      "transit",
+      "education",
+      "library"
+    ],
+    "answer": "B",
+    "explanation": "transit — 公共交通运输系统"
+  },
+  {
+    "title": "The author chose to ______ her novel The Last Summer.",
+    "options": [
+      "illustrate",
+      "entitle",
+      "translate",
+      "shorten"
+    ],
+    "answer": "B",
+    "explanation": "entitle — 给作品命名"
+  },
+  {
+    "title": "He made a quick pencil ______ before starting the detailed oil painting.",
+    "options": [
+      "photograph",
+      "engraving",
+      "sketch",
+      "sculpture"
+    ],
+    "answer": "C",
+    "explanation": "sketch — 草图"
+  },
+  {
+    "title": "The video went ______ overnight, with millions of people sharing it online.",
+    "options": [
+      "private",
+      "silent",
+      "missing",
+      "viral"
+    ],
+    "answer": "D",
+    "explanation": "viral — 迅速传播的"
+  },
+  {
+    "title": "The court relied on ______ evidence from scientific tests of the fingerprints.",
+    "options": [
+      "financial",
+      "forensic",
+      "literary",
+      "fictional"
+    ],
+    "answer": "B",
+    "explanation": "forensic — 法证的、法医的"
+  },
+  {
+    "title": "We reached a ______ agreement over the phone and put it in writing later.",
+    "options": [
+      "verbal",
+      "printed",
+      "written",
+      "signed"
+    ],
+    "answer": "A",
+    "explanation": "verbal — 口头的"
+  },
+  {
+    "title": "The offer was so ______ that dozens of people immediately applied.",
+    "options": [
+      "unpleasant",
+      "unattractive",
+      "discouraging",
+      "appealing"
+    ],
+    "answer": "D",
+    "explanation": "appealing — 有吸引力的"
+  },
+  {
+    "title": "The researchers studied the ______ effects of loneliness on thoughts and emotions.",
+    "options": [
+      "geological",
+      "psychological",
+      "architectural",
+      "mechanical"
+    ],
+    "answer": "B",
+    "explanation": "psychological — 心理的"
+  },
+  {
+    "title": "The portrait was so ______ that it made him look ten years younger.",
+    "options": [
+      "uncomplimentary",
+      "unattractive",
+      "unkind",
+      "flattering"
+    ],
+    "answer": "D",
+    "explanation": "flattering — 把人拍得比实际好看的"
+  },
+  {
+    "title": "Given the clear evidence of danger, the parents' concern was entirely ______.",
+    "options": [
+      "baseless",
+      "unreasonable",
+      "warranted",
+      "groundless"
+    ],
+    "answer": "C",
+    "explanation": "warranted — 有正当理由的"
+  },
+  {
+    "title": "A thirty-second ______ for a new shampoo interrupted the TV show.",
+    "options": [
+      "commercial",
+      "interview",
+      "forecast",
+      "documentary"
+    ],
+    "answer": "A",
+    "explanation": "commercial — 电视或电台广告"
+  },
+  {
+    "title": "The advertisement was ______ because it hid extra fees and gave a false impression of the price.",
+    "options": [
+      "misleading",
+      "honest",
+      "accurate",
+      "straightforward"
+    ],
+    "answer": "A",
+    "explanation": "misleading — 误导人的"
+  },
+  {
+    "title": "The story was told in a ______ of six episodes broadcast one after another.",
+    "options": [
+      "pair",
+      "summary",
+      "selection",
+      "series"
+    ],
+    "answer": "D",
+    "explanation": "series — 系列、一连串"
+  },
+  {
+    "title": "Each ______ in the experiment completed a questionnaire after taking part.",
+    "options": [
+      "bystander",
+      "participant",
+      "outsider",
+      "spectator"
+    ],
+    "answer": "B",
+    "explanation": "participant — 参与者"
+  },
+  {
+    "title": "The library replaced its paper files with a fully ______ database managed by software.",
+    "options": [
+      "printed",
+      "manual",
+      "handwritten",
+      "computerized"
+    ],
+    "answer": "D",
+    "explanation": "computerized — 计算机化的"
+  },
+  {
+    "title": "The camera projected a sharp ______ of the bird onto the monitor.",
+    "options": [
+      "echo",
+      "odor",
+      "image",
+      "noise"
+    ],
+    "answer": "C",
+    "explanation": "image — 图像、图片"
+  },
+  {
+    "title": "We only need to ______ the design slightly, keeping most of it unchanged.",
+    "options": [
+      "replace",
+      "discard",
+      "modify",
+      "destroy"
+    ],
+    "answer": "C",
+    "explanation": "modify — 修改、稍作改动"
+  },
+  {
+    "title": "Can you ______ the singer by her voice and tell me her name?",
+    "options": [
+      "invite",
+      "imitate",
+      "interview",
+      "identify"
+    ],
+    "answer": "D",
+    "explanation": "identify — 认出、识别"
+  },
+  {
+    "title": "The file remained ______, exactly as it was when we received it.",
+    "options": [
+      "revised",
+      "edited",
+      "shortened",
+      "unmodified"
+    ],
+    "answer": "D",
+    "explanation": "unmodified — 未更改的"
+  },
+  {
+    "title": "Some people rarely ______ their emotions openly, even when they feel strongly.",
+    "options": [
+      "hide",
+      "display",
+      "conceal",
+      "suppress"
+    ],
+    "answer": "B",
+    "explanation": "display — 显示、表现"
+  },
+  {
+    "title": "Favoring candidates from his own school showed clear ______ in the selection process.",
+    "options": [
+      "fairness",
+      "bias",
+      "neutrality",
+      "balance"
+    ],
+    "answer": "B",
+    "explanation": "bias — 偏见、偏心"
+  },
+  {
+    "title": "The two events were completely ______, with no connection between them.",
+    "options": [
+      "unrelated",
+      "connected",
+      "linked",
+      "intertwined"
+    ],
+    "answer": "A",
+    "explanation": "unrelated — 无关的"
+  },
+  {
+    "title": "A map is a visual ______ of an area on a smaller scale.",
+    "options": [
+      "occupation",
+      "expansion",
+      "exploration",
+      "representation"
+    ],
+    "answer": "D",
+    "explanation": "representation — 描绘、表现"
+  },
+  {
+    "title": "Reporting double the actual sales gave investors an ______ impression of the company's success.",
+    "options": [
+      "modest",
+      "understated",
+      "accurate",
+      "inflated"
+    ],
+    "answer": "D",
+    "explanation": "inflated — 夸大的、言过其实的"
+  },
+  {
+    "title": "Trembling hands can be a physical ______ of nervousness, making the feeling visible.",
+    "options": [
+      "prevention",
+      "treatment",
+      "manifestation",
+      "cure"
+    ],
+    "answer": "C",
+    "explanation": "manifestation — 表现、显露"
+  },
+  {
+    "title": "The software's audio ______ tools improve sound quality by reducing background noise.",
+    "options": [
+      "recording",
+      "storage",
+      "enhancement",
+      "deletion"
+    ],
+    "answer": "C",
+    "explanation": "enhancement — 提升、改善"
+  },
+  {
+    "title": "People often ______ the time a task will take, allowing three hours for a one-hour job.",
+    "options": [
+      "overestimate",
+      "record",
+      "underestimate",
+      "shorten"
+    ],
+    "answer": "A",
+    "explanation": "overestimate — 高估"
+  },
+  {
+    "title": "The forecast gave a 90 percent ______ of rain, meaning a shower was very probable.",
+    "options": [
+      "likelihood",
+      "intensity",
+      "quantity",
+      "duration"
+    ],
+    "answer": "A",
+    "explanation": "likelihood — 可能性"
+  },
+  {
+    "title": "Students who ______ class discussions regularly contribute their own ideas.",
+    "options": [
+      "engage in",
+      "keep away from",
+      "withdraw from",
+      "stay out of"
+    ],
+    "answer": "A",
+    "explanation": "engage in — 参与、从事"
+  },
+  {
+    "title": "Its excellent schools make this a highly ______ neighborhood for families.",
+    "options": [
+      "inconvenient",
+      "unpopular",
+      "unsuitable",
+      "desirable"
+    ],
+    "answer": "D",
+    "explanation": "desirable — 值得想要的、令人向往的"
+  },
+  {
+    "title": "For a machine built a century ago, it runs ______ well, surprising even the experts.",
+    "options": [
+      "scarcely",
+      "predictably",
+      "remarkably",
+      "barely"
+    ],
+    "answer": "C",
+    "explanation": "remarkably — 异常地、格外地"
+  },
+  {
+    "title": "The graduates decided to ______ their old textbooks to the school without asking for payment.",
+    "options": [
+      "sell",
+      "donate",
+      "rent",
+      "lend"
+    ],
+    "answer": "B",
+    "explanation": "donate — 捐赠"
+  },
+  {
+    "title": "Helping people in need without expecting anything in return is an act of ______.",
+    "options": [
+      "cruelty",
+      "selfishness",
+      "greed",
+      "charity"
+    ],
+    "answer": "D",
+    "explanation": "charity — 慈善、救济"
+  },
+  {
+    "title": "The museum received a generous ______ of rare paintings as a gift from a collector.",
+    "options": [
+      "loan",
+      "donation",
+      "request",
+      "purchase"
+    ],
+    "answer": "B",
+    "explanation": "donation — 捐赠、捐赠物"
+  },
+  {
+    "title": "We are preparing for the ______ conference, which starts next Friday.",
+    "options": [
+      "cancelled",
+      "past",
+      "concluded",
+      "upcoming"
+    ],
+    "answer": "D",
+    "explanation": "upcoming — 即将到来的"
+  },
+  {
+    "title": "Voters will choose the next head of the republic in the ______ election.",
+    "options": [
+      "municipal",
+      "parliamentary",
+      "presidential",
+      "regional"
+    ],
+    "answer": "C",
+    "explanation": "presidential — 总统的、总统职位的"
+  },
+  {
+    "title": "Calculating averages and standard deviations is part of ______ analysis.",
+    "options": [
+      "grammatical",
+      "literary",
+      "statistical",
+      "musical"
+    ],
+    "answer": "C",
+    "explanation": "statistical — 统计的、统计学的"
+  },
+  {
+    "title": "The timetable was ______ ambitious, allowing just one day to build an entire bridge.",
+    "options": [
+      "sensibly",
+      "unrealistically",
+      "modestly",
+      "reasonably"
+    ],
+    "answer": "B",
+    "explanation": "unrealistically — 不切实际地"
+  },
+  {
+    "title": "These plants are particularly ______ to frost and are easily damaged by cold nights.",
+    "options": [
+      "indifferent",
+      "insensitive",
+      "resistant",
+      "susceptible"
+    ],
+    "answer": "D",
+    "explanation": "susceptible — 易受影响的、易感染的"
+  },
+  {
+    "title": "She bought fifty shares of ______ in a technology company.",
+    "options": [
+      "property",
+      "stock",
+      "equipment",
+      "machinery"
+    ],
+    "answer": "B",
+    "explanation": "stock — 股票、股份"
+  },
+  {
+    "title": "An ______ puts money into a business hoping to earn a financial return.",
+    "options": [
+      "instructor",
+      "interpreter",
+      "investor",
+      "inventor"
+    ],
+    "answer": "C",
+    "explanation": "investor — 投资者"
+  },
+  {
+    "title": "The ______ software changes its difficulty level to suit each learner's needs.",
+    "options": [
+      "fixed",
+      "rigid",
+      "adaptive",
+      "inflexible"
+    ],
+    "answer": "C",
+    "explanation": "adaptive — 有适应性的"
+  },
+  {
+    "title": "He tried to ______ his readers by presenting invented stories as facts.",
+    "options": [
+      "inform",
+      "enlighten",
+      "educate",
+      "deceive"
+    ],
+    "answer": "D",
+    "explanation": "deceive — 欺骗、蒙蔽"
+  },
+  {
+    "title": "A distinguishing ______ of the zebra is its pattern of black and white stripes.",
+    "options": [
+      "diet",
+      "habitat",
+      "behavior",
+      "characteristic"
+    ],
+    "answer": "D",
+    "explanation": "characteristic — 特征、特点"
+  },
+  {
+    "title": "Pretending to be someone else to mislead people is a form of ______.",
+    "options": [
+      "transparency",
+      "honesty",
+      "deception",
+      "cooperation"
+    ],
+    "answer": "C",
+    "explanation": "deception — 欺骗、蒙骗"
+  },
+  {
+    "title": "Solving a complex logic puzzle is ______ demanding because it requires sustained mental effort.",
+    "options": [
+      "cognitively",
+      "politically",
+      "physically",
+      "financially"
+    ],
+    "answer": "A",
+    "explanation": "cognitively — 在认知方面"
+  },
+  {
+    "title": "The climb was so ______ that we needed an hour to recover.",
+    "options": [
+      "gentle",
+      "effortless",
+      "relaxing",
+      "taxing"
+    ],
+    "answer": "D",
+    "explanation": "taxing — 费力的、累人的"
+  },
+  {
+    "title": "A person who knowingly tricks others into believing lies is a ______.",
+    "options": [
+      "defender",
+      "receiver",
+      "believer",
+      "deceiver"
+    ],
+    "answer": "D",
+    "explanation": "deceiver — 骗子、欺骗者"
+  },
+  {
+    "title": "The witnesses gave ______ accounts, one saying the light was red and the other saying it was green.",
+    "options": [
+      "identical",
+      "conflicting",
+      "consistent",
+      "matching"
+    ],
+    "answer": "B",
+    "explanation": "conflicting — 相互矛盾的"
+  },
+  {
+    "title": "Memory and reasoning are examples of ______ abilities involved in processing information.",
+    "options": [
+      "athletic",
+      "cognitive",
+      "muscular",
+      "respiratory"
+    ],
+    "answer": "B",
+    "explanation": "cognitive — 认知的"
+  },
+  {
+    "title": "This instrument can ______ tiny changes in temperature that people cannot feel.",
+    "options": [
+      "detect",
+      "deny",
+      "design",
+      "deliver"
+    ],
+    "answer": "A",
+    "explanation": "detect — 发现、察觉"
+  },
+  {
+    "title": "The argument rests on the ______ that all people have equal rights.",
+    "options": [
+      "premise",
+      "penalty",
+      "promise",
+      "prediction"
+    ],
+    "answer": "A",
+    "explanation": "premise — 前提"
+  },
+  {
+    "title": "I ______ the chance to solve hard puzzles because I enjoy every minute of the challenge.",
+    "options": [
+      "dread",
+      "avoid",
+      "resent",
+      "relish"
+    ],
+    "answer": "D",
+    "explanation": "relish — 享受、喜爱"
+  },
+  {
+    "title": "When I said the lake was frozen solid, I meant it ______, without any exaggeration.",
+    "options": [
+      "literally",
+      "figuratively",
+      "jokingly",
+      "symbolically"
+    ],
+    "answer": "A",
+    "explanation": "literally — 确实地、真正地"
+  },
+  {
+    "title": "There was so much new information that I could not ______ all of it in one lesson.",
+    "options": [
+      "give away",
+      "throw out",
+      "hand out",
+      "take in"
+    ],
+    "answer": "D",
+    "explanation": "take in — 领会、理解"
+  },
+  {
+    "title": "Patience is a personality ______ that makes her a good teacher.",
+    "options": [
+      "theory",
+      "conflict",
+      "test",
+      "trait"
+    ],
+    "answer": "D",
+    "explanation": "trait — 特性、品质"
+  },
+  {
+    "title": "Long dry summers and mild wet winters ______ this region's climate.",
+    "options": [
+      "characterize",
+      "damage",
+      "interrupt",
+      "contradict"
+    ],
+    "answer": "A",
+    "explanation": "characterize — 是……的特征、以……为特征"
+  },
+  {
+    "title": "Driven by ______, the child kept asking why the stars shine.",
+    "options": [
+      "boredom",
+      "exhaustion",
+      "curiosity",
+      "indifference"
+    ],
+    "answer": "C",
+    "explanation": "curiosity — 好奇心"
+  },
+  {
+    "title": "The task measures ______ by asking children to invent unusual uses for everyday objects.",
+    "options": [
+      "obedience",
+      "endurance",
+      "creativity",
+      "accuracy"
+    ],
+    "answer": "C",
+    "explanation": "creativity — 创造力"
+  },
+  {
+    "title": "She drank coffee from a large ceramic ______ with a handle and no saucer.",
+    "options": [
+      "mug",
+      "tray",
+      "plate",
+      "fork"
+    ],
+    "answer": "A",
+    "explanation": "mug — 马克杯"
+  },
+  {
+    "title": "The posters aim to raise public ______ of the importance of protecting wildlife.",
+    "options": [
+      "awareness",
+      "ownership",
+      "funding",
+      "approval"
+    ],
+    "answer": "A",
+    "explanation": "awareness — 意识、认识"
+  },
+  {
+    "title": "______ solving puzzles, my younger sister is the expert in our family.",
+    "options": [
+      "When it comes to",
+      "As soon as",
+      "Now that",
+      "Even though"
+    ],
+    "answer": "A",
+    "explanation": "when it comes to — 涉及、说到"
+  },
+  {
+    "title": "She slowly regained ______ and opened her eyes after being unconscious for a minute.",
+    "options": [
+      "consciousness",
+      "interest",
+      "patience",
+      "confidence"
+    ],
+    "answer": "A",
+    "explanation": "consciousness — 意识、知觉"
+  },
+  {
+    "title": "The quilt was a colorful ______ of small fabric squares sewn together.",
+    "options": [
+      "thread",
+      "roll",
+      "sheet",
+      "patchwork"
+    ],
+    "answer": "D",
+    "explanation": "patchwork — 拼缝物、拼布工艺"
+  },
+  {
+    "title": "Using both eyes together gives us ______ vision and helps us judge depth.",
+    "options": [
+      "peripheral",
+      "binocular",
+      "blurred",
+      "monocular"
+    ],
+    "answer": "B",
+    "explanation": "binocular — 双眼并用的"
+  },
+  {
+    "title": "The two schools have a fierce sporting ______ and compete for the same trophy every year.",
+    "options": [
+      "ceremony",
+      "agreement",
+      "rivalry",
+      "alliance"
+    ],
+    "answer": "C",
+    "explanation": "rivalry — 竞争、较量"
+  },
+  {
+    "title": "The two bells rang ______, starting at exactly the same instant.",
+    "options": [
+      "independently",
+      "consecutively",
+      "alternately",
+      "simultaneously"
+    ],
+    "answer": "D",
+    "explanation": "simultaneously — 同时地"
+  },
+  {
+    "title": "Humans cannot ______ ultraviolet light with the naked eye.",
+    "options": [
+      "produce",
+      "perceive",
+      "redirect",
+      "store"
+    ],
+    "answer": "B",
+    "explanation": "perceive — 察觉、意识到"
+  },
+  {
+    "title": "Use a spatula to ______ the pancake so the other side can cook.",
+    "options": [
+      "flip",
+      "stir",
+      "crush",
+      "slice"
+    ],
+    "answer": "A",
+    "explanation": "flip — 快速翻动、翻转"
+  },
+  {
+    "title": "Heat causes the two pieces of glass to ______ into a single piece.",
+    "options": [
+      "fuse",
+      "split",
+      "break",
+      "dissolve"
+    ],
+    "answer": "A",
+    "explanation": "fuse — 融合、结合"
+  },
+  {
+    "title": "In psychology, the mental impression formed from sensory input is called a ______.",
+    "options": [
+      "percept",
+      "preference",
+      "prediction",
+      "precept"
+    ],
+    "answer": "A",
+    "explanation": "percept — 感知、知觉印象"
+  },
+  {
+    "title": "A thoughtful review should ______ the author's ideas in depth instead of simply listing them.",
+    "options": [
+      "skip over",
+      "engage with",
+      "turn away from",
+      "glance at"
+    ],
+    "answer": "B",
+    "explanation": "engage with — 认真考虑、深入探讨"
+  },
+  {
+    "title": "The theory needs ______ evidence from actual observations and experiments.",
+    "options": [
+      "empirical",
+      "speculative",
+      "fictional",
+      "imaginary"
+    ],
+    "answer": "A",
+    "explanation": "empirical — 以实验或经验为依据的"
+  },
+  {
+    "title": "The coast is warm and humid. ______, the inland desert is cold and dry.",
+    "options": [
+      "In contrast",
+      "For the same reason",
+      "In other words",
+      "In the same way"
+    ],
+    "answer": "A",
+    "explanation": "in contrast — 与之相反、相比之下"
+  },
+  {
+    "title": "The personality dimension associated with being outgoing and enjoying social gatherings is ______.",
+    "options": [
+      "pessimism",
+      "introversion",
+      "perfectionism",
+      "extroversion"
+    ],
+    "answer": "D",
+    "explanation": "extroversion — 性格外向"
+  },
+  {
+    "title": "The personality dimension linked to frequent anxiety and emotional instability is ______.",
+    "options": [
+      "optimism",
+      "sociability",
+      "neuroticism",
+      "openness"
+    ],
+    "answer": "C",
+    "explanation": "neuroticism — 神经质"
+  },
+  {
+    "title": "In the Big Five model, kindness and willingness to cooperate are signs of ______.",
+    "options": [
+      "agreeableness",
+      "independence",
+      "hostility",
+      "ambition"
+    ],
+    "answer": "A",
+    "explanation": "agreeableness — 随和性、亲和性"
+  },
+  {
+    "title": "People who are organized, responsible and careful about meeting deadlines score high in ______.",
+    "options": [
+      "carelessness",
+      "conscientiousness",
+      "forgetfulness",
+      "impulsiveness"
+    ],
+    "answer": "B",
+    "explanation": "conscientiousness — 严谨性、自觉性"
+  },
+  {
+    "title": "The team developed an ______ solution using a technique nobody had tried before.",
+    "options": [
+      "ordinary",
+      "innovative",
+      "conventional",
+      "traditional"
+    ],
+    "answer": "B",
+    "explanation": "innovative — 创新的、采用新方法的"
+  },
+  {
+    "title": "I won't reveal the answer, but I can ______ at it by giving you a small clue.",
+    "options": [
+      "hint",
+      "laugh",
+      "stare",
+      "shout"
+    ],
+    "answer": "A",
+    "explanation": "hint — 暗示、透露"
+  },
+  {
+    "title": "The low valley is ______ to flooding whenever heavy rain falls.",
+    "options": [
+      "resistant",
+      "indifferent",
+      "prone",
+      "insensitive"
+    ],
+    "answer": "C",
+    "explanation": "prone — 易于发生不良情况的"
+  },
+  {
+    "title": "His unfounded belief that everyone was secretly plotting against him was described as ______.",
+    "options": [
+      "sympathy",
+      "enthusiasm",
+      "paranoia",
+      "nostalgia"
+    ],
+    "answer": "C",
+    "explanation": "paranoia — 妄想症、偏执狂"
+  },
+  {
+    "title": "Despite overwhelming evidence to the contrary, he clung to the ______ that he was a king.",
+    "options": [
+      "certainty",
+      "discovery",
+      "proof",
+      "delusion"
+    ],
+    "answer": "D",
+    "explanation": "delusion — 妄想、错误观念"
+  },
+  {
+    "title": "Readers may ______ the joke as an insult if they miss the playful tone.",
+    "options": [
+      "misinterpret",
+      "repeat",
+      "translate",
+      "appreciate"
+    ],
+    "answer": "A",
+    "explanation": "misinterpret — 误解"
+  },
+  {
+    "title": "Listening and resolving disagreements are important ______ skills for working with others.",
+    "options": [
+      "mechanical",
+      "mathematical",
+      "interpersonal",
+      "technical"
+    ],
+    "answer": "C",
+    "explanation": "interpersonal — 人际关系的"
+  },
+  {
+    "title": "The most obvious ______ between the twins is that both have the same unusual eye color.",
+    "options": [
+      "disagreement",
+      "distance",
+      "difference",
+      "similarity"
+    ],
+    "answer": "D",
+    "explanation": "similarity — 相似点、相似之处"
+  },
+  {
+    "title": "The current edition corrects several mistakes in the ______ edition published last year.",
+    "options": [
+      "next",
+      "forthcoming",
+      "previous",
+      "future"
+    ],
+    "answer": "C",
+    "explanation": "previous — 先前的、以前的"
+  },
+  {
+    "title": "The term ______ refers to a naturally occurring hallucinogenic compound named after the mushroom genus Psilocybe.",
+    "options": [
+      "melatonin",
+      "caffeine",
+      "penicillin",
+      "psilocybin"
+    ],
+    "answer": "D",
+    "explanation": "psilocybin — 裸盖菇素、二甲基羟色胺磷酸酯"
+  },
+  {
+    "title": "A substance that can cause someone to see things that are not there is described as ______.",
+    "options": [
+      "waterproof",
+      "nutritional",
+      "hallucinogenic",
+      "antibacterial"
+    ],
+    "answer": "C",
+    "explanation": "hallucinogenic — 引起幻觉的"
+  },
+  {
+    "title": "She practiced silent ______, sitting still and gently bringing her attention back to her breathing.",
+    "options": [
+      "debate",
+      "calculation",
+      "meditation",
+      "conversation"
+    ],
+    "answer": "C",
+    "explanation": "meditation — 冥想、沉思"
+  },
+  {
+    "title": "Brain cells communicate through complex ______ networks of interconnected neurons.",
+    "options": [
+      "social",
+      "railway",
+      "neural",
+      "wireless"
+    ],
+    "answer": "C",
+    "explanation": "neural — 神经的、神经系统的"
+  },
+  {
+    "title": "All the students ______ in organizing the festival received certificates for their work.",
+    "options": [
+      "indifferent",
+      "absent",
+      "hesitant",
+      "involved"
+    ],
+    "answer": "D",
+    "explanation": "involved — 参与的、有关联的"
+  },
+  {
+    "title": "The move from paper letters to email marked a major ______ in communication habits.",
+    "options": [
+      "shift",
+      "pause",
+      "barrier",
+      "delay"
+    ],
+    "answer": "A",
+    "explanation": "shift — 转变、改变"
+  },
+  {
+    "title": "The air ______ traps dust before it enters the room.",
+    "options": [
+      "pump",
+      "heater",
+      "filter",
+      "outlet"
+    ],
+    "answer": "C",
+    "explanation": "filter — 过滤器"
+  },
+  {
+    "title": "On her hundredth birthday, my grandmother officially became a ______.",
+    "options": [
+      "graduate",
+      "newborn",
+      "centenarian",
+      "teenager"
+    ],
+    "answer": "C",
+    "explanation": "centenarian — 百岁或百岁以上的老人"
+  },
+  {
+    "title": "Try to book a train ticket. ______, we can take the bus instead.",
+    "options": [
+      "For instance",
+      "Failing that",
+      "As a result",
+      "In the meantime"
+    ],
+    "answer": "B",
+    "explanation": "failing that — 不然的话、如果那行不通"
+  },
+  {
+    "title": "The giant tortoise is famous for its ______, with some living well over a century.",
+    "options": [
+      "speed",
+      "agility",
+      "intelligence",
+      "longevity"
+    ],
+    "answer": "D",
+    "explanation": "longevity — 长寿、寿命"
+  },
+  {
+    "title": "To uncover the truth, the reporter decided to ______ the old records and examine every detail.",
+    "options": [
+      "dig into",
+      "cover up",
+      "pass over",
+      "throw away"
+    ],
+    "answer": "A",
+    "explanation": "dig into — 探究、钻研"
+  },
+  {
+    "title": "The instructions were so ______ that nobody could understand them.",
+    "options": [
+      "precise",
+      "obscure",
+      "straightforward",
+      "explicit"
+    ],
+    "answer": "B",
+    "explanation": "obscure — 难理解的、不清楚的"
+  },
+  {
+    "title": "She enrolled in a ______ program to earn a PhD in history.",
+    "options": [
+      "secondary",
+      "doctoral",
+      "vocational",
+      "preschool"
+    ],
+    "answer": "B",
+    "explanation": "doctoral — 博士的、博士学位的"
+  },
+  {
+    "title": "To complete his master's degree, he wrote a research ______ of eighty pages.",
+    "options": [
+      "diary",
+      "thesis",
+      "brochure",
+      "certificate"
+    ],
+    "answer": "B",
+    "explanation": "thesis — 学位论文"
+  },
+  {
+    "title": "The rope hung ______ between the posts until we pulled it tight.",
+    "options": [
+      "taut",
+      "straight",
+      "slack",
+      "rigid"
+    ],
+    "answer": "C",
+    "explanation": "slack — 松弛的、不紧的"
+  },
+  {
+    "title": "The suitcase weighed thirty kilos, ______ above the ten-kilo limit.",
+    "options": [
+      "slightly",
+      "way",
+      "just",
+      "barely"
+    ],
+    "answer": "B",
+    "explanation": "way — 大大地、远远地"
+  },
+  {
+    "title": "The survey measured people's overall ______ by asking about their health and happiness.",
+    "options": [
+      "income",
+      "well-being",
+      "occupation",
+      "height"
+    ],
+    "answer": "B",
+    "explanation": "well-being — 健康、幸福"
+  },
+  {
+    "title": "A blood sugar level above normal but below the diabetes range may be described as ______.",
+    "options": [
+      "bacterial",
+      "prediabetic",
+      "prenatal",
+      "postoperative"
+    ],
+    "answer": "B",
+    "explanation": "prediabetic — 糖尿病前期的"
+  },
+  {
+    "title": "I didn't count them, but there were ______ fifty people in the hall.",
+    "options": [
+      "precisely",
+      "certainly",
+      "exactly",
+      "roughly"
+    ],
+    "answer": "D",
+    "explanation": "roughly — 大约、粗略地"
+  },
+  {
+    "title": "The last-place team's victory was a ______ upset that shocked everyone.",
+    "options": [
+      "routine",
+      "stunning",
+      "predictable",
+      "trivial"
+    ],
+    "answer": "B",
+    "explanation": "stunning — 令人震惊的"
+  },
+  {
+    "title": "The ______ poet was admired worldwide and had won many international awards.",
+    "options": [
+      "unknown",
+      "forgotten",
+      "anonymous",
+      "celebrated"
+    ],
+    "answer": "D",
+    "explanation": "celebrated — 著名的、受赞誉的"
+  },
+  {
+    "title": "Italy and Greece are both ______ countries bordering the sea between Europe and Africa.",
+    "options": [
+      "Arctic",
+      "Caribbean",
+      "Mediterranean",
+      "Baltic"
+    ],
+    "answer": "C",
+    "explanation": "Mediterranean — 地中海的、地中海沿岸的"
+  },
+  {
+    "title": "The heart and blood vessels together form the ______ system.",
+    "options": [
+      "nervous",
+      "cardiovascular",
+      "skeletal",
+      "reproductive"
+    ],
+    "answer": "B",
+    "explanation": "cardiovascular — 心血管的"
+  },
+  {
+    "title": "The recipe feeds four, so one quarter of the dish is a single ______.",
+    "options": [
+      "menu",
+      "batch",
+      "recipe",
+      "serving"
+    ],
+    "answer": "D",
+    "explanation": "serving — 一人份食物"
+  },
+  {
+    "title": "A sudden interruption of blood flow to part of the brain can cause an ischemic ______.",
+    "options": [
+      "sprain",
+      "stroke",
+      "fracture",
+      "rash"
+    ],
+    "answer": "B",
+    "explanation": "stroke — 中风"
+  },
+  {
+    "title": "The problem has ______ causes, including poor lighting, noise and lack of space.",
+    "options": [
+      "sole",
+      "multiple",
+      "unique",
+      "single"
+    ],
+    "answer": "B",
+    "explanation": "multiple — 多种的、多重的"
+  },
+  {
+    "title": "The label lists the ______ content of each portion in kilocalories.",
+    "options": [
+      "chemical",
+      "caloric",
+      "mineral",
+      "liquid"
+    ],
+    "answer": "B",
+    "explanation": "caloric — 热量的、卡路里的"
+  },
+  {
+    "title": "The survey measured daily water ______ by recording how much each person drank.",
+    "options": [
+      "output",
+      "supply",
+      "quality",
+      "intake"
+    ],
+    "answer": "D",
+    "explanation": "intake — 摄入量"
+  },
+  {
+    "title": "A few kind words can ______ toward making a new student feel welcome.",
+    "options": [
+      "run out of time",
+      "fall apart",
+      "get in the way",
+      "go a long way"
+    ],
+    "answer": "D",
+    "explanation": "go a long way — 有很大帮助"
+  },
+  {
+    "title": "The company intends to ______ costs by half, cutting expenses from ten million to five million.",
+    "options": [
+      "raise",
+      "double",
+      "slash",
+      "maintain"
+    ],
+    "answer": "C",
+    "explanation": "slash — 大幅削减"
+  },
+  {
+    "title": "The documentary follows the events that ______ the final match, ending just before kickoff.",
+    "options": [
+      "lead up to",
+      "come after",
+      "follow on from",
+      "take place after"
+    ],
+    "answer": "A",
+    "explanation": "lead up to — 发生在……之前、临近"
+  },
+  {
+    "title": "With little hope of recovery, the economic outlook was ______.",
+    "options": [
+      "encouraging",
+      "grim",
+      "promising",
+      "bright"
+    ],
+    "answer": "B",
+    "explanation": "grim — 令人担忧的、严峻的"
+  },
+  {
+    "title": "Please lock the gate to ______ that no sheep escape.",
+    "options": [
+      "deny",
+      "ensure",
+      "doubt",
+      "forget"
+    ],
+    "answer": "B",
+    "explanation": "ensure — 确保、保证"
+  },
+  {
+    "title": "If doubling one quantity always halves the other, the two quantities have an ______ relationship.",
+    "options": [
+      "independent",
+      "exponential",
+      "inverse",
+      "additive"
+    ],
+    "answer": "C",
+    "explanation": "inverse — 相反的、反向的"
+  },
+  {
+    "title": "The survey records a separate response from each ______ rather than one per family.",
+    "options": [
+      "committee",
+      "organization",
+      "household",
+      "individual"
+    ],
+    "answer": "D",
+    "explanation": "individual — 个人、个体"
+  },
+  {
+    "title": "In the usual American academic ranking, an ______ ranks above an assistant professor and below a full professor.",
+    "options": [
+      "administrative assistant",
+      "associate professor",
+      "academic adviser",
+      "exchange student"
+    ],
+    "answer": "B",
+    "explanation": "associate professor — 副教授"
+  },
+  {
+    "title": "The study of how diseases are distributed and spread in populations is called ______.",
+    "options": [
+      "ecology",
+      "anatomy",
+      "astronomy",
+      "epidemiology"
+    ],
+    "answer": "D",
+    "explanation": "epidemiology — 流行病学"
+  },
+  {
+    "title": "Heavy rain raised the river level, which ______ caused nearby fields to flood.",
+    "options": [
+      "on purpose",
+      "in advance",
+      "by chance",
+      "in turn"
+    ],
+    "answer": "D",
+    "explanation": "in turn — 转而、进而"
+  },
+  {
+    "title": "Completing a marathon at age ninety was a truly ______ achievement that amazed the crowd.",
+    "options": [
+      "routine",
+      "trivial",
+      "commonplace",
+      "remarkable"
+    ],
+    "answer": "D",
+    "explanation": "remarkable — 非凡的、出众的"
+  },
+  {
+    "title": "The unexpected victory gave the team's confidence a much-needed ______.",
+    "options": [
+      "boost",
+      "decline",
+      "blow",
+      "setback"
+    ],
+    "answer": "A",
+    "explanation": "boost — 增加、改进"
+  },
+  {
+    "title": "The review was entirely ______, criticizing every detail and offering no praise.",
+    "options": [
+      "positive",
+      "favorable",
+      "negative",
+      "enthusiastic"
+    ],
+    "answer": "C",
+    "explanation": "negative — 消极的、负面的"
+  },
+  {
+    "title": "Please be ______ of the time and finish before the bell rings.",
+    "options": [
+      "mindful",
+      "careless",
+      "ignorant",
+      "unaware"
+    ],
+    "answer": "A",
+    "explanation": "mindful — 留意的、注意的"
+  },
+  {
+    "title": "After the sleepless night, his ______ brain could hardly make sense of a simple sentence.",
+    "options": [
+      "alerted",
+      "clear",
+      "addled",
+      "focused"
+    ],
+    "answer": "C",
+    "explanation": "addled — 思想糊涂的、头脑混乱的"
+  },
+  {
+    "title": "The old dog was too ______ to stand without help.",
+    "options": [
+      "powerful",
+      "vigorous",
+      "sturdy",
+      "frail"
+    ],
+    "answer": "D",
+    "explanation": "frail — 虚弱的、衰弱的"
+  },
+  {
+    "title": "The awareness that all humans must eventually die is an awareness of our own ______.",
+    "options": [
+      "dignity",
+      "immortality",
+      "mortality",
+      "identity"
+    ],
+    "answer": "C",
+    "explanation": "mortality — 死亡、必死性"
+  },
+  {
+    "title": "The deadline is ______, and no requests to change it will be considered.",
+    "options": [
+      "tentative",
+      "flexible",
+      "adjustable",
+      "nonnegotiable"
+    ],
+    "answer": "D",
+    "explanation": "nonnegotiable — 不容商量的、绝对的"
+  },
+  {
+    "title": "The old car needs new tires and brakes, ______ a completely new engine as well.",
+    "options": [
+      "not to mention",
+      "at the expense of",
+      "in place of",
+      "in exchange for"
+    ],
+    "answer": "A",
+    "explanation": "not to mention — 更不用说"
+  },
+  {
+    "title": "The final decision should ______ with the authority to make it, not to a random visitor.",
+    "options": [
+      "be up to someone",
+      "be kept from someone",
+      "be hidden from someone",
+      "be denied to someone"
+    ],
+    "answer": "A",
+    "explanation": "be up to someone — 由某人决定"
+  },
+  {
+    "title": "The two copies are ______ identical, differing only in one comma.",
+    "options": [
+      "completely",
+      "exactly",
+      "practically",
+      "absolutely"
+    ],
+    "answer": "C",
+    "explanation": "practically — 几乎、差不多"
+  },
+  {
+    "title": "The old factory's complete ______ into a public library took two years.",
+    "options": [
+      "translation",
+      "transmission",
+      "transportation",
+      "transformation"
+    ],
+    "answer": "D",
+    "explanation": "transformation — 改变、转变"
+  },
+  {
+    "title": "One small misunderstanding can ______ a chain of arguments that did not exist before.",
+    "options": [
+      "trigger",
+      "resolve",
+      "prevent",
+      "settle"
+    ],
+    "answer": "A",
+    "explanation": "trigger — 引发、激发"
+  },
+  {
+    "title": "Sales jumped from ten to ten thousand overnight, a ______ increase.",
+    "options": [
+      "modest",
+      "slight",
+      "gradual",
+      "dramatic"
+    ],
+    "answer": "D",
+    "explanation": "dramatic — 突然的、巨大的"
+  },
+  {
+    "title": "The report focuses on ______ technologies that are only beginning to appear.",
+    "options": [
+      "established",
+      "ancient",
+      "outdated",
+      "emerging"
+    ],
+    "answer": "D",
+    "explanation": "emerging — 新兴的、刚出现的"
+  },
+  {
+    "title": "The chemical processes by which the body turns food into energy are part of ______.",
+    "options": [
+      "memory",
+      "circulation",
+      "motion",
+      "metabolism"
+    ],
+    "answer": "D",
+    "explanation": "metabolism — 新陈代谢"
+  },
+  {
+    "title": "A scientist who studies the brain and nervous system is a ______.",
+    "options": [
+      "botanist",
+      "geologist",
+      "neuroscientist",
+      "linguist"
+    ],
+    "answer": "C",
+    "explanation": "neuroscientist — 神经科学家"
+  },
+  {
+    "title": "She earned a ______, short for Doctor of Philosophy, after defending her dissertation.",
+    "options": [
+      "PhD",
+      "BA",
+      "MSc",
+      "MBA"
+    ],
+    "answer": "A",
+    "explanation": "PhD — 哲学博士、博士学位"
+  },
+  {
+    "title": "A food that supplies many calories in a small portion is said to be ______ dense.",
+    "options": [
+      "calorically",
+      "politically",
+      "geographically",
+      "visually"
+    ],
+    "answer": "A",
+    "explanation": "calorically — 从热量角度、按卡路里计算"
+  },
+  {
+    "title": "A water molecule contains two hydrogen atoms and one oxygen atom, giving it the ______ formula H₂O.",
+    "options": [
+      "molecular",
+      "legal",
+      "economic",
+      "mathematical"
+    ],
+    "answer": "A",
+    "explanation": "molecular — 分子的"
+  },
+  {
+    "title": "The map changed ______ when the flood washed away half the island.",
+    "options": [
+      "subtly",
+      "drastically",
+      "gradually",
+      "slightly"
+    ],
+    "answer": "B",
+    "explanation": "drastically — 大幅度地、剧烈地"
+  },
+  {
+    "title": "Please ______ the seeds evenly over the soil instead of leaving them in a pile.",
+    "options": [
+      "stack",
+      "scatter",
+      "gather",
+      "collect"
+    ],
+    "answer": "B",
+    "explanation": "scatter — 使分散、撒开"
+  },
+  {
+    "title": "The hospital provides ______ care, with staff on duty day and night.",
+    "options": [
+      "part-time",
+      "around-the-clock",
+      "daytime",
+      "intermittent"
+    ],
+    "answer": "B",
+    "explanation": "around-the-clock — 连续不断的、昼夜不停的"
+  },
+  {
+    "title": "The cut of meat was so ______ that thick white layers of fat surrounded the lean parts.",
+    "options": [
+      "lean",
+      "salty",
+      "dry",
+      "fatty"
+    ],
+    "answer": "D",
+    "explanation": "fatty — 含脂肪多的"
+  },
+  {
+    "title": "The large organ in the upper right abdomen that produces bile is the ______.",
+    "options": [
+      "kidney",
+      "pancreas",
+      "liver",
+      "stomach"
+    ],
+    "answer": "C",
+    "explanation": "liver — 肝脏"
+  },
+  {
+    "title": "Redness, swelling and heat are classic signs of ______ in injured tissue.",
+    "options": [
+      "growth",
+      "inflammation",
+      "circulation",
+      "digestion"
+    ],
+    "answer": "B",
+    "explanation": "inflammation — 炎症"
+  },
+  {
+    "title": "The first appearance of this fossil serves as a geological ______ indicating the start of a new period.",
+    "options": [
+      "accident",
+      "marker",
+      "obstacle",
+      "mystery"
+    ],
+    "answer": "B",
+    "explanation": "marker — 标志、标识"
+  },
+  {
+    "title": "As we walked away from the stage, the sound began to ______ until we could barely hear it.",
+    "options": [
+      "intensify",
+      "grow",
+      "diminish",
+      "rise"
+    ],
+    "answer": "C",
+    "explanation": "diminish — 减少、减小"
+  },
+  {
+    "title": "Doctors rated the ______ of each injury on a scale from mild to critical.",
+    "options": [
+      "timing",
+      "severity",
+      "origin",
+      "location"
+    ],
+    "answer": "B",
+    "explanation": "severity — 严重性、严重程度"
+  },
+  {
+    "title": "The heart and lungs are ______ organs located inside the chest.",
+    "options": [
+      "artificial",
+      "visible",
+      "external",
+      "internal"
+    ],
+    "answer": "D",
+    "explanation": "internal — 体内的、内部的"
+  },
+  {
+    "title": "A biological cycle lasting about twenty-four hours is called a ______ cycle.",
+    "options": [
+      "circadian",
+      "yearly",
+      "lunar",
+      "seasonal"
+    ],
+    "answer": "A",
+    "explanation": "circadian — 昼夜节律的"
+  },
+  {
+    "title": "The drummer tapped a steady ______ that everyone could clap along to.",
+    "options": [
+      "melody",
+      "harmony",
+      "lyric",
+      "rhythm"
+    ],
+    "answer": "D",
+    "explanation": "rhythm — 节奏、节律"
+  },
+  {
+    "title": "I had to ______ until midnight to finish the project, even though I was sleepy.",
+    "options": [
+      "sleep in",
+      "lie down",
+      "nod off",
+      "stay up"
+    ],
+    "answer": "D",
+    "explanation": "stay up — 熬夜、不睡觉"
+  },
+  {
+    "title": "The cottage stood ______ tall trees that surrounded it on every side.",
+    "options": [
+      "outside",
+      "amid",
+      "beyond",
+      "above"
+    ],
+    "answer": "B",
+    "explanation": "amid — 在……当中"
+  },
+  {
+    "title": "A power cut can ______ normal classes by shutting off every computer.",
+    "options": [
+      "simplify",
+      "disrupt",
+      "improve",
+      "support"
+    ],
+    "answer": "B",
+    "explanation": "disrupt — 扰乱、使混乱"
+  },
+  {
+    "title": "The exhibition attracted ______ visitors, with thousands arriving on opening day alone.",
+    "options": [
+      "a shortage of",
+      "a pair of",
+      "a host of",
+      "a handful of"
+    ],
+    "answer": "C",
+    "explanation": "a host of — 大量、许多"
+  },
+  {
+    "title": "I have no proof, but I ______ that the missing key is still somewhere in the car.",
+    "options": [
+      "prove",
+      "guarantee",
+      "suspect",
+      "demonstrate"
+    ],
+    "answer": "C",
+    "explanation": "suspect — 怀疑、猜想"
+  },
+  {
+    "title": "Loose cables can ______ a serious risk to people walking across the floor.",
+    "options": [
+      "remove",
+      "reduce",
+      "eliminate",
+      "pose"
+    ],
+    "answer": "D",
+    "explanation": "pose — 造成、形成"
+  },
+  {
+    "title": "The new findings ______ a faulty sensor as the likely cause of the failure.",
+    "options": [
+      "overlook",
+      "dismiss",
+      "implicate",
+      "exclude"
+    ],
+    "answer": "C",
+    "explanation": "implicate — 表明或暗示……是起因"
+  },
+  {
+    "title": "Young plants get the ______ they need from nutrients in the soil.",
+    "options": [
+      "sunlight",
+      "shelter",
+      "nourishment",
+      "warmth"
+    ],
+    "answer": "C",
+    "explanation": "nourishment — 营养、滋养品"
+  },
+  {
+    "title": "Going without food for a period of time is called ______.",
+    "options": [
+      "feasting",
+      "tasting",
+      "snacking",
+      "fasting"
+    ],
+    "answer": "D",
+    "explanation": "fasting — 禁食、斋戒"
+  },
+  {
+    "title": "Languages ______ gradually over centuries as speakers introduce new words and expressions.",
+    "options": [
+      "evolve",
+      "remain",
+      "freeze",
+      "disappear"
+    ],
+    "answer": "A",
+    "explanation": "evolve — 演变、进化"
+  },
+  {
+    "title": "We were told the room would be smaller, so we adjusted the seating plan ______.",
+    "options": [
+      "randomly",
+      "accordingly",
+      "independently",
+      "carelessly"
+    ],
+    "answer": "B",
+    "explanation": "accordingly — 相应地"
+  },
+  {
+    "title": "The stomach and intestines are parts of the ______ system that breaks down food.",
+    "options": [
+      "respiratory",
+      "urinary",
+      "digestive",
+      "muscular"
+    ],
+    "answer": "C",
+    "explanation": "digestive — 消化的、助消化的"
+  },
+  {
+    "title": "Insulin is a ______ released by the pancreas to help regulate blood sugar.",
+    "options": [
+      "hormone",
+      "pigment",
+      "bacterium",
+      "mineral"
+    ],
+    "answer": "A",
+    "explanation": "hormone — 激素、荷尔蒙"
+  },
+  {
+    "title": "His excitement began to ______ as the long wait slowly drained his enthusiasm.",
+    "options": [
+      "mount",
+      "intensify",
+      "peak",
+      "ebb"
+    ],
+    "answer": "D",
+    "explanation": "ebb — 减弱、逐渐衰退"
+  },
+  {
+    "title": "Public interest tends to ______, rising and falling in repeated cycles.",
+    "options": [
+      "remain constant",
+      "vanish completely",
+      "rise forever",
+      "ebb and flow"
+    ],
+    "answer": "D",
+    "explanation": "ebb and flow — 起伏、消长"
+  },
+  {
+    "title": "Most nutrients are absorbed in the small ______, a long tube between the stomach and the large bowel.",
+    "options": [
+      "lung",
+      "bladder",
+      "throat",
+      "intestine"
+    ],
+    "answer": "D",
+    "explanation": "intestine — 肠"
+  },
+  {
+    "title": "The experienced team worked like a ______ machine, with every part running smoothly.",
+    "options": [
+      "worn-out",
+      "well-oiled",
+      "poorly built",
+      "broken-down"
+    ],
+    "answer": "B",
+    "explanation": "well-oiled — 运转顺畅的"
+  },
+  {
+    "title": "We ordered ______ from a restaurant and picked it up to eat at home.",
+    "options": [
+      "furniture",
+      "groceries",
+      "cookware",
+      "takeout"
+    ],
+    "answer": "D",
+    "explanation": "takeout — 外卖食品"
+  },
+  {
+    "title": "The kitchen had a small ______ with shelves for flour, rice and canned goods.",
+    "options": [
+      "pantry",
+      "balcony",
+      "bathroom",
+      "hallway"
+    ],
+    "answer": "A",
+    "explanation": "pantry — 食品储藏室"
+  },
+  {
+    "title": "Rising seas ______ coastal villages by putting homes at risk of flooding.",
+    "options": [
+      "protect",
+      "benefit",
+      "rescue",
+      "threaten"
+    ],
+    "answer": "D",
+    "explanation": "threaten — 危及、威胁"
+  },
+  {
+    "title": "Technicians use a standard weight to ______ the scale so that it measures accurately.",
+    "options": [
+      "calibrate",
+      "decorate",
+      "dismantle",
+      "transport"
+    ],
+    "answer": "A",
+    "explanation": "calibrate — 校准、调节"
+  },
+  {
+    "title": "A small ______ study was conducted to test the methods before the full research project began.",
+    "options": [
+      "final",
+      "historical",
+      "nationwide",
+      "pilot"
+    ],
+    "answer": "D",
+    "explanation": "pilot — 试验性的"
+  },
+  {
+    "title": "An ______ investigates patterns of disease across populations to understand how outbreaks spread.",
+    "options": [
+      "astronomer",
+      "engineer",
+      "epidemiologist",
+      "economist"
+    ],
+    "answer": "C",
+    "explanation": "epidemiologist — 流行病学家"
+  },
+  {
+    "title": "The answer is ______ yes, with absolutely no doubt in my mind.",
+    "options": [
+      "perhaps",
+      "probably",
+      "definitely",
+      "possibly"
+    ],
+    "answer": "C",
+    "explanation": "definitely — 肯定地、无疑地"
+  },
+  {
+    "title": "Trillions of microbes live in the human ______, especially in the large intestine.",
+    "options": [
+      "gut",
+      "skull",
+      "heart",
+      "spine"
+    ],
+    "answer": "A",
+    "explanation": "gut — 内脏、肠道"
+  },
+  {
+    "title": "The students were eager to ______ the new approach and immediately began using it.",
+    "options": [
+      "abandon",
+      "reject",
+      "embrace",
+      "resist"
+    ],
+    "answer": "C",
+    "explanation": "embrace — 欣然接受、乐意采用"
+  },
+  {
+    "title": "______ French, she speaks two other languages, Spanish and Italian.",
+    "options": [
+      "In spite of",
+      "In addition to",
+      "In place of",
+      "Instead of"
+    ],
+    "answer": "B",
+    "explanation": "in addition to — 除……之外还"
+  },
+  {
+    "title": "Researchers will ______ the data carefully to discover patterns in the results.",
+    "options": [
+      "conceal",
+      "erase",
+      "analyze",
+      "ignore"
+    ],
+    "answer": "C",
+    "explanation": "analyze — 分析"
+  },
+  {
+    "title": "The box contained ______ sand, with no other material inside.",
+    "options": [
+      "everything except",
+      "nothing but",
+      "far more than",
+      "anything except"
+    ],
+    "answer": "B",
+    "explanation": "nothing but — 只有、只不过"
+  },
+  {
+    "title": "Knowing from everyday experience that rain makes roads slippery is a matter of ______.",
+    "options": [
+      "common sense",
+      "literary theory",
+      "advanced algebra",
+      "formal logic"
+    ],
+    "answer": "A",
+    "explanation": "common sense — 常识、基本判断力"
+  },
+  {
+    "title": "The sport of developing muscles through exercise and displaying them in competitions is called ______.",
+    "options": [
+      "cycling",
+      "diving",
+      "bodybuilding",
+      "fencing"
+    ],
+    "answer": "C",
+    "explanation": "bodybuilding — 健美运动"
+  },
+  {
+    "title": "The committee's main ______ was that the library should extend its opening hours.",
+    "options": [
+      "recommendation",
+      "observation",
+      "discovery",
+      "complaint"
+    ],
+    "answer": "A",
+    "explanation": "recommendation — 建议"
+  },
+  {
+    "title": "The bird vanished ______, so quickly that I barely saw it leave.",
+    "options": [
+      "in a flash",
+      "little by little",
+      "over time",
+      "at a leisurely pace"
+    ],
+    "answer": "A",
+    "explanation": "in a flash — 转瞬间、一下子"
+  },
+  {
+    "title": "He felt a ______ vibration in his pocket even though his phone was at home.",
+    "options": [
+      "phantom",
+      "recorded",
+      "mechanical",
+      "genuine"
+    ],
+    "answer": "A",
+    "explanation": "phantom — 幻觉的、虚幻的"
+  },
+  {
+    "title": "We heard the low continuous ______ of bees around the flowers.",
+    "options": [
+      "buzz",
+      "crash",
+      "roar",
+      "splash"
+    ],
+    "answer": "A",
+    "explanation": "buzz — 嗡嗡声、脑中充满思绪"
+  },
+  {
+    "title": "My phone is set to ______ silently, shaking slightly whenever a message arrives.",
+    "options": [
+      "sing",
+      "flash",
+      "vibrate",
+      "ring"
+    ],
+    "answer": "C",
+    "explanation": "vibrate — 振动、颤动"
+  },
+  {
+    "title": "She chose a piano tune as her ______ so she would hear it whenever someone called.",
+    "options": [
+      "username",
+      "wallpaper",
+      "password",
+      "ringtone"
+    ],
+    "answer": "D",
+    "explanation": "ringtone — 手机铃声"
+  },
+  {
+    "title": "The witness explained the delay so ______ that even the skeptical judge found the account believable.",
+    "options": [
+      "plausibly",
+      "vaguely",
+      "absurdly",
+      "unconvincingly"
+    ],
+    "answer": "A",
+    "explanation": "plausibly — 似乎有理地、令人信服地"
+  },
+  {
+    "title": "My old printer tends to ______, jamming whenever I need it most.",
+    "options": [
+      "act up",
+      "work perfectly",
+      "cool down",
+      "speed up"
+    ],
+    "answer": "A",
+    "explanation": "act up — 出毛病"
+  },
+  {
+    "title": "The child was so ______ to her teddy bear that she took it everywhere.",
+    "options": [
+      "hostile",
+      "opposed",
+      "indifferent",
+      "attached"
+    ],
+    "answer": "D",
+    "explanation": "attached — 依恋的、喜爱的"
+  },
+  {
+    "title": "We conducted a ______ by asking five hundred students the same ten questions.",
+    "options": [
+      "lecture",
+      "survey",
+      "rehearsal",
+      "concert"
+    ],
+    "answer": "B",
+    "explanation": "survey — 调查、民意测验"
+  },
+  {
+    "title": "Young birds are ______ on their parents for food until they can feed themselves.",
+    "options": [
+      "confident",
+      "independent",
+      "dependent",
+      "focused"
+    ],
+    "answer": "C",
+    "explanation": "dependent — 依靠的"
+  },
+  {
+    "title": "Shared traditions help hold together the social ______ of a community.",
+    "options": [
+      "fabric",
+      "calendar",
+      "media",
+      "event"
+    ],
+    "answer": "A",
+    "explanation": "fabric — 基本结构"
+  },
+  {
+    "title": "After work, she enjoys some ______ with no duties or appointments.",
+    "options": [
+      "overtime",
+      "paperwork",
+      "downtime",
+      "homework"
+    ],
+    "answer": "C",
+    "explanation": "downtime — 休息时间、停工时间"
+  },
+  {
+    "title": "While waiting nervously, he began to ______ with his pen, turning it over and over in his fingers.",
+    "options": [
+      "write",
+      "sign",
+      "fiddle",
+      "draw"
+    ],
+    "answer": "C",
+    "explanation": "fiddle — 用手胡乱摆弄"
+  },
+  {
+    "title": "Please ______ behind the other customers and wait for your turn.",
+    "options": [
+      "walk away",
+      "rush ahead",
+      "get in line",
+      "jump the queue"
+    ],
+    "answer": "C",
+    "explanation": "get in line — 排队"
+  },
+  {
+    "title": "A medical professional who works directly with patients is called a ______.",
+    "options": [
+      "librarian",
+      "chemist",
+      "technician",
+      "clinician"
+    ],
+    "answer": "D",
+    "explanation": "clinician — 临床医生"
+  },
+  {
+    "title": "The noise was ______, far above the permitted level.",
+    "options": [
+      "moderate",
+      "negligible",
+      "acceptable",
+      "excessive"
+    ],
+    "answer": "D",
+    "explanation": "excessive — 过多的、过度的"
+  },
+  {
+    "title": "The twelve chapters together ______ the entire book.",
+    "options": [
+      "review",
+      "introduce",
+      "constitute",
+      "summarize"
+    ],
+    "answer": "C",
+    "explanation": "constitute — 构成、形成、成为"
+  },
+  {
+    "title": "An uncontrollable need to repeat an activity despite harmful consequences may indicate an ______.",
+    "options": [
+      "addiction",
+      "advantage",
+      "ability",
+      "achievement"
+    ],
+    "answer": "A",
+    "explanation": "addiction — 瘾、成瘾"
+  },
+  {
+    "title": "Please give us an ______ on the project so we know what has changed since yesterday.",
+    "options": [
+      "outline",
+      "update",
+      "introduction",
+      "estimate"
+    ],
+    "answer": "B",
+    "explanation": "update — 最新消息、更新内容"
+  },
+  {
+    "title": "A hospital specializing in the treatment of mental illness provides ______ care.",
+    "options": [
+      "optical",
+      "psychiatric",
+      "surgical",
+      "dental"
+    ],
+    "answer": "B",
+    "explanation": "psychiatric — 精神病学的"
+  },
+  {
+    "title": "Scholars regard this as the ______ biography, unlikely to be surpassed in accuracy or detail.",
+    "options": [
+      "definitive",
+      "preliminary",
+      "incomplete",
+      "unreliable"
+    ],
+    "answer": "A",
+    "explanation": "definitive — 最权威的、最可靠的"
+  },
+  {
+    "title": "Doctors use examinations and tests to ______ an illness by determining exactly what it is.",
+    "options": [
+      "spread",
+      "cure",
+      "diagnose",
+      "prevent"
+    ],
+    "answer": "C",
+    "explanation": "diagnose — 诊断、判断"
+  },
+  {
+    "title": "The roads were covered in ice. ______ those conditions, it is easy to understand why the buses were late.",
+    "options": [
+      "Apart from",
+      "Regardless of",
+      "Given",
+      "Contrary to"
+    ],
+    "answer": "C",
+    "explanation": "given — 考虑到"
+  },
+  {
+    "title": "The investigation is still ______, and no final report has been issued.",
+    "options": [
+      "complete",
+      "closed",
+      "ongoing",
+      "finished"
+    ],
+    "answer": "C",
+    "explanation": "ongoing — 持续进行中的"
+  },
+  {
+    "title": "The newly discovered letters may ______ the mystery by explaining why she left.",
+    "options": [
+      "shed light on",
+      "draw attention away from",
+      "add confusion to",
+      "cast doubt on"
+    ],
+    "answer": "A",
+    "explanation": "shed light on — 阐明、解释"
+  },
+  {
+    "title": "Visitors can explore a ______ museum that exists only on a computer screen.",
+    "options": [
+      "virtual",
+      "outdoor",
+      "physical",
+      "brick-built"
+    ],
+    "answer": "A",
+    "explanation": "virtual — 虚拟的"
+  },
+  {
+    "title": "The tissue showed ______ changes caused by disease rather than normal growth.",
+    "options": [
+      "pathological",
+      "seasonal",
+      "voluntary",
+      "healthy"
+    ],
+    "answer": "A",
+    "explanation": "pathological — 病态的、与疾病有关的"
+  },
+  {
+    "title": "He checked his phone ______, unable to stop even when he wanted to.",
+    "options": [
+      "compulsively",
+      "casually",
+      "deliberately",
+      "rarely"
+    ],
+    "answer": "A",
+    "explanation": "compulsively — 难以抑制地"
+  },
+  {
+    "title": "Seeing my students succeed makes teaching deeply ______ and gives me great satisfaction.",
+    "options": [
+      "discouraging",
+      "pointless",
+      "rewarding",
+      "disappointing"
+    ],
+    "answer": "C",
+    "explanation": "rewarding — 有益的、令人满足的"
+  },
+  {
+    "title": "In the experiment, a sudden flash served as the ______ that caused the pupils to contract.",
+    "options": [
+      "consequence",
+      "conclusion",
+      "stimulus",
+      "response"
+    ],
+    "answer": "C",
+    "explanation": "stimulus — 刺激、刺激物"
+  },
+  {
+    "title": "______ the heavy rain, the game went ahead exactly as scheduled, surprising everyone who expected cancellation.",
+    "options": [
+      "Thanks to",
+      "Despite",
+      "Because of",
+      "Due to"
+    ],
+    "answer": "B",
+    "explanation": "despite — 尽管、不顾"
+  },
+  {
+    "title": "The plan proved ______ because it created more difficulties than it solved.",
+    "options": [
+      "straightforward",
+      "ideal",
+      "problematic",
+      "flawless"
+    ],
+    "answer": "C",
+    "explanation": "problematic — 成问题的、难以处理的"
+  },
+  {
+    "title": "A distinctive ______ of this phone is its foldable screen.",
+    "options": [
+      "price",
+      "weight",
+      "feature",
+      "purpose"
+    ],
+    "answer": "C",
+    "explanation": "feature — 特点、特征"
+  },
+  {
+    "title": "Her eyes are ______ to light, so even a dim lamp causes discomfort.",
+    "options": [
+      "blind",
+      "indifferent",
+      "resistant",
+      "hypersensitive"
+    ],
+    "answer": "D",
+    "explanation": "hypersensitive — 过于敏感的"
+  },
+  {
+    "title": "The director's raised hand was my ______ to walk onto the stage.",
+    "options": [
+      "cue",
+      "audience",
+      "costume",
+      "rehearsal"
+    ],
+    "answer": "A",
+    "explanation": "cue — 暗示、提示、信号"
+  },
+  {
+    "title": "The two problems are closely ______ because they share the same cause.",
+    "options": [
+      "related",
+      "opposed",
+      "separated",
+      "isolated"
+    ],
+    "answer": "A",
+    "explanation": "related — 有关联的"
+  },
+  {
+    "title": "After weeks alone at sea, sailors often ______ human company and long for conversation.",
+    "options": [
+      "dislike",
+      "reject",
+      "avoid",
+      "crave"
+    ],
+    "answer": "D",
+    "explanation": "crave — 渴望、热望"
+  },
+  {
+    "title": "The litter survey classified the discarded filter and unsmoked end as a ______.",
+    "options": [
+      "cigarette butt",
+      "paper clip",
+      "plastic straw",
+      "bottle cap"
+    ],
+    "answer": "A",
+    "explanation": "cigarette butt — 烟蒂"
+  },
+  {
+    "title": "My phone sent me a ______ telling me that a new message had arrived.",
+    "options": [
+      "battery",
+      "notification",
+      "subscription",
+      "keyboard"
+    ],
+    "answer": "B",
+    "explanation": "notification — 通知、通报"
+  },
+  {
+    "title": "Different readers may ______ the same poem in different ways and find different meanings in it.",
+    "options": [
+      "print",
+      "copy",
+      "interpret",
+      "spell"
+    ],
+    "answer": "C",
+    "explanation": "interpret — 理解、解释、阐释"
+  },
+  {
+    "title": "To warm your hands by friction, ______ them together quickly.",
+    "options": [
+      "tie",
+      "press",
+      "hold",
+      "rub"
+    ],
+    "answer": "D",
+    "explanation": "rub — 摩擦、搓"
+  },
+  {
+    "title": "The weather service issued an ______ warning residents of an approaching storm.",
+    "options": [
+      "alert",
+      "award",
+      "invitation",
+      "apology"
+    ],
+    "answer": "A",
+    "explanation": "alert — 警报"
+  },
+  {
+    "title": "The building looks ancient, but ______ it was built only last year.",
+    "options": [
+      "on paper",
+      "in reality",
+      "in theory",
+      "for example"
+    ],
+    "answer": "B",
+    "explanation": "in reality — 实际上"
+  },
+  {
+    "title": "A mechanical ______ prevented the elevator from working properly.",
+    "options": [
+      "upgrade",
+      "improvement",
+      "inspection",
+      "malfunction"
+    ],
+    "answer": "D",
+    "explanation": "malfunction — 功能障碍、机能障碍"
+  },
+  {
+    "title": "His inability to work without constant help revealed his ______ on others.",
+    "options": [
+      "influence",
+      "dependency",
+      "victory",
+      "authority"
+    ],
+    "answer": "B",
+    "explanation": "dependency — 依赖、依靠"
+  },
+  {
+    "title": "We measured the ______ of calls by counting how many arrived each hour.",
+    "options": [
+      "loudness",
+      "frequency",
+      "length",
+      "content"
+    ],
+    "answer": "B",
+    "explanation": "frequency — 发生率、频率"
+  },
+  {
+    "title": "The university offers ______ courses for students working toward their first bachelor's degree.",
+    "options": [
+      "postdoctoral",
+      "postgraduate",
+      "preschool",
+      "undergraduate"
+    ],
+    "answer": "D",
+    "explanation": "undergraduate — 本科生的"
+  },
+  {
+    "title": "Lack of sleep made him so ______ that even small noises annoyed him.",
+    "options": [
+      "calm",
+      "irritable",
+      "cheerful",
+      "patient"
+    ],
+    "answer": "B",
+    "explanation": "irritable — 易怒的、急躁的"
+  },
+  {
+    "title": "The company that makes these washing machines in its own factory is the ______.",
+    "options": [
+      "retailer",
+      "consumer",
+      "manufacturer",
+      "importer"
+    ],
+    "answer": "C",
+    "explanation": "manufacturer — 生产商、制造商"
+  },
+  {
+    "title": "I can ______ you that your reservation is confirmed, so there is no need to worry.",
+    "options": [
+      "doubt",
+      "ask",
+      "assure",
+      "question"
+    ],
+    "answer": "C",
+    "explanation": "assure — 向……保证、使确信"
+  },
+  {
+    "title": "To ______ is human, and everyone makes mistakes sometimes.",
+    "options": [
+      "learn",
+      "sleep",
+      "dream",
+      "err"
+    ],
+    "answer": "D",
+    "explanation": "err — 犯错"
+  },
+  {
+    "title": "The writer borrowed the title of Huxley's famous novel to describe the exciting but unsettling ______ of intelligent machines.",
+    "options": [
+      "quiet country life",
+      "distant historical past",
+      "brave new world",
+      "golden old days"
+    ],
+    "answer": "C",
+    "explanation": "brave new world — 美丽新世界、令人不安的新局面"
+  },
+  {
+    "title": "The ______ of unemployment haunted workers who feared the factory might close.",
+    "options": [
+      "appeal",
+      "specter",
+      "reward",
+      "joy"
+    ],
+    "answer": "B",
+    "explanation": "specter — 挥之不去的恐惧"
+  },
+  {
+    "title": "Weeks without rain could ______ a severe water shortage, leaving farmers deeply worried.",
+    "options": [
+      "rule out the possibility of",
+      "remove the risk of",
+      "put an end to",
+      "raise the specter of"
+    ],
+    "answer": "D",
+    "explanation": "raise the specter of — 引起对……的恐惧"
+  },
+  {
+    "title": "The island is heavily ______ on imported food because it grows very little of its own.",
+    "options": [
+      "keen",
+      "intent",
+      "based",
+      "reliant"
+    ],
+    "answer": "D",
+    "explanation": "reliant — 依赖的、依靠的"
+  },
+  {
+    "title": "A mentor helped her ______ the complicated application process and avoid common mistakes.",
+    "options": [
+      "abandon",
+      "navigate",
+      "complicate",
+      "lengthen"
+    ],
+    "answer": "B",
+    "explanation": "navigate — 设法应对、找到正确方法"
+  },
+  {
+    "title": "We arranged the desks to ______ the number of seats, fitting in as many as possible.",
+    "options": [
+      "halve",
+      "maximize",
+      "decrease",
+      "limit"
+    ],
+    "answer": "B",
+    "explanation": "maximize — 最大化"
+  },
+  {
+    "title": "To ______ waste, we reused every scrap of material we could.",
+    "options": [
+      "increase",
+      "minimize",
+      "double",
+      "produce"
+    ],
+    "answer": "B",
+    "explanation": "minimize — 最小化"
+  },
+  {
+    "title": "A loose floorboard is a tripping ______ that could cause someone to fall.",
+    "options": [
+      "precaution",
+      "hazard",
+      "warning",
+      "symptom"
+    ],
+    "answer": "B",
+    "explanation": "hazard — 危险、隐患"
+  },
+  {
+    "title": "She practices every day to ______ her piano skills and become a better musician.",
+    "options": [
+      "neglect",
+      "hone",
+      "weaken",
+      "abandon"
+    ],
+    "answer": "B",
+    "explanation": "hone — 磨炼、提高"
+  },
+  {
+    "title": "The workshop lets students ______ with one another by exchanging ideas in small groups.",
+    "options": [
+      "argue",
+      "interact",
+      "compete",
+      "disagree"
+    ],
+    "answer": "B",
+    "explanation": "interact — 互动、交流"
+  },
+  {
+    "title": "The children waited in eager ______, excited about the surprise that was about to arrive.",
+    "options": [
+      "disappointment",
+      "regret",
+      "anticipation",
+      "frustration"
+    ],
+    "answer": "C",
+    "explanation": "anticipation — 期盼、预期"
+  },
+  {
+    "title": "The two new roommates got along ______, becoming close friends almost immediately.",
+    "options": [
+      "awkwardly",
+      "famously",
+      "poorly",
+      "badly"
+    ],
+    "answer": "B",
+    "explanation": "famously — 非常、十分"
+  },
+  {
+    "title": "A question about hobbies can be a good conversation ______ when meeting someone new.",
+    "options": [
+      "barrier",
+      "starter",
+      "stopper",
+      "ending"
+    ],
+    "answer": "B",
+    "explanation": "starter — 开场白、起始动作"
+  },
+  {
+    "title": "The nickname ______ blends the words snow and Armageddon to describe a massive blizzard.",
+    "options": [
+      "snowfall",
+      "snowflake",
+      "snowmageddon",
+      "snowstorm"
+    ],
+    "answer": "C",
+    "explanation": "snowmageddon — 雪灾、特大暴风雪"
+  },
+  {
+    "title": "The campaign managed to ______ support from hundreds of volunteers who joined the effort.",
+    "options": [
+      "garner",
+      "reject",
+      "discourage",
+      "lose"
+    ],
+    "answer": "A",
+    "explanation": "garner — 获得、收集"
+  },
+  {
+    "title": "The show's audience ______ rose as more viewers tuned in each week.",
+    "options": [
+      "rating",
+      "schedule",
+      "budget",
+      "script"
+    ],
+    "answer": "A",
+    "explanation": "rating — 收视率、收听率"
+  },
+  {
+    "title": "The runners from other teams are our ______ in tomorrow's race.",
+    "options": [
+      "teammates",
+      "fans",
+      "competition",
+      "coaches"
+    ],
+    "answer": "C",
+    "explanation": "competition — 竞争者、对手"
+  },
+  {
+    "title": "With only two chapters finished out of twenty, the book is ______ complete.",
+    "options": [
+      "nowhere near",
+      "as good as",
+      "just about",
+      "very nearly"
+    ],
+    "answer": "A",
+    "explanation": "nowhere near — 远不及、差得远"
+  },
+  {
+    "title": "Her friends helped her ______ the difficult winter and come out stronger in spring.",
+    "options": [
+      "bring about",
+      "go back to",
+      "get through",
+      "give in to"
+    ],
+    "answer": "C",
+    "explanation": "get through — 熬过、度过"
+  },
+  {
+    "title": "Unsure about the weather, we decided to play it ______ and carry umbrellas.",
+    "options": [
+      "rough",
+      "loose",
+      "safe",
+      "wild"
+    ],
+    "answer": "C",
+    "explanation": "safe — 谨慎的、小心的"
+  },
+  {
+    "title": "In the passage, a solid ______ is a respectable, conventional member of society who prefers to avoid risks.",
+    "options": [
+      "citizen",
+      "tourist",
+      "stranger",
+      "rebel"
+    ],
+    "answer": "A",
+    "explanation": "citizen — 古板保守的人"
+  },
+  {
+    "title": "The mountain crossing was ______, with falling rocks and steep drops on both sides.",
+    "options": [
+      "secure",
+      "harmless",
+      "perilous",
+      "effortless"
+    ],
+    "answer": "C",
+    "explanation": "perilous — 危险的、艰险的"
+  },
+  {
+    "title": "The symptoms were obvious, but the ______ cause lay hidden for years.",
+    "options": [
+      "visible",
+      "apparent",
+      "outward",
+      "underlying"
+    ],
+    "answer": "D",
+    "explanation": "underlying — 潜在的、内在的"
+  },
+  {
+    "title": "Scientists are studying the biological ______ by which cells repair damaged DNA.",
+    "options": [
+      "diagram",
+      "habitat",
+      "specimen",
+      "mechanism"
+    ],
+    "answer": "D",
+    "explanation": "mechanism — 机制、构造"
+  },
+  {
+    "title": "Some abilities seem to come ______, without teaching or practice, from birth.",
+    "options": [
+      "deliberately",
+      "artificially",
+      "innately",
+      "gradually"
+    ],
+    "answer": "C",
+    "explanation": "innately — 天生地、与生俱来地"
+  },
+  {
+    "title": "She traveled from village to village to ______ the last surviving speakers of the language.",
+    "options": [
+      "turn down",
+      "keep away from",
+      "seek out",
+      "hide from"
+    ],
+    "answer": "C",
+    "explanation": "seek out — 找出、寻求"
+  },
+  {
+    "title": "The name of a ______ comes from the initials of building, antenna, span and earth.",
+    "options": [
+      "long jump",
+      "triple jump",
+      "BASE jump",
+      "high jump"
+    ],
+    "answer": "C",
+    "explanation": "BASE jump — 低空跳伞、定点跳伞"
+  },
+  {
+    "title": "They plan to ______ money in the company in the hope of earning a profit.",
+    "options": [
+      "owe",
+      "withdraw",
+      "invest",
+      "borrow"
+    ],
+    "answer": "C",
+    "explanation": "invest — 投资、入股"
+  },
+  {
+    "title": "The town decided to ______ better public transport by funding new buses.",
+    "options": [
+      "do away with",
+      "turn away from",
+      "cut back on",
+      "invest in"
+    ],
+    "answer": "D",
+    "explanation": "invest in — 投入、投资于"
+  },
+  {
+    "title": "Prices are extremely ______, rising and falling sharply within hours.",
+    "options": [
+      "volatile",
+      "stable",
+      "constant",
+      "predictable"
+    ],
+    "answer": "A",
+    "explanation": "volatile — 易剧烈波动的、不稳定的"
+  },
+  {
+    "title": "Even in an emergency, it is important not to ______ and start panicking.",
+    "options": [
+      "keep calm",
+      "think clearly",
+      "stay focused",
+      "lose one's head"
+    ],
+    "answer": "D",
+    "explanation": "lose one's head — 慌乱、失去自制"
+  },
+  {
+    "title": "At the amusement park we rode a ______ whose cars raced along tracks with steep drops and loops.",
+    "options": [
+      "roller coaster",
+      "merry-go-round",
+      "Ferris wheel",
+      "bumper car"
+    ],
+    "answer": "A",
+    "explanation": "roller coaster — 过山车"
+  },
+  {
+    "title": "A difficult ski run marked with a dark four-sided symbol is called a ______ run.",
+    "options": [
+      "blue square",
+      "black diamond",
+      "green circle",
+      "yellow triangle"
+    ],
+    "answer": "B",
+    "explanation": "black diamond — 黑钻石级难滑雪道"
+  },
+  {
+    "title": "We followed a narrow hiking ______ through the forest to the waterfall.",
+    "options": [
+      "vehicle",
+      "trail",
+      "tunnel",
+      "tower"
+    ],
+    "answer": "B",
+    "explanation": "trail — 小径、路线"
+  },
+  {
+    "title": "The prepared strip of packed snow where skiers race downhill is called a ______.",
+    "options": [
+      "piste",
+      "pool",
+      "rink",
+      "court"
+    ],
+    "answer": "A",
+    "explanation": "piste — 滑雪道"
+  },
+  {
+    "title": "A researcher who studies human society and social relationships is a ______.",
+    "options": [
+      "sociologist",
+      "zoologist",
+      "geologist",
+      "physicist"
+    ],
+    "answer": "A",
+    "explanation": "sociologist — 社会学家"
+  },
+  {
+    "title": "The sociological term ______ describes voluntary risk-taking at the boundary between control and chaos.",
+    "options": [
+      "homework",
+      "paperwork",
+      "edgework",
+      "teamwork"
+    ],
+    "answer": "C",
+    "explanation": "edgework — 边缘作业、主动挑战风险的活动"
+  },
+  {
+    "title": "People who ______ regularly take serious risks for the excitement they bring.",
+    "options": [
+      "take no chances",
+      "stay out of trouble",
+      "live on the edge",
+      "play by the rules"
+    ],
+    "answer": "C",
+    "explanation": "live on the edge — 生活在险境中、爱冒险"
+  },
+  {
+    "title": "Our rough calculations closely ______ the exact results, differing by less than one percent.",
+    "options": [
+      "contradict",
+      "replace",
+      "exclude",
+      "approximate"
+    ],
+    "answer": "D",
+    "explanation": "approximate — 近似、接近"
+  },
+  {
+    "title": "The wind piled loose snow against the fence, forming a deep ______.",
+    "options": [
+      "icicle",
+      "snowflake",
+      "glacier",
+      "snowdrift"
+    ],
+    "answer": "D",
+    "explanation": "snowdrift — 风吹积成的雪堆"
+  },
+  {
+    "title": "The photographer managed to ______ the exact moment the bird took flight in a single image.",
+    "options": [
+      "forget",
+      "capture",
+      "predict",
+      "postpone"
+    ],
+    "answer": "B",
+    "explanation": "capture — 记录、引起注意"
+  },
+  {
+    "title": "The damage was ______, just a tiny scratch on the door.",
+    "options": [
+      "extensive",
+      "major",
+      "minor",
+      "serious"
+    ],
+    "answer": "C",
+    "explanation": "minor — 次要的、较小的"
+  },
+  {
+    "title": "Outwardly she remained calm, hiding her ______ fears from everyone around her.",
+    "options": [
+      "public",
+      "visible",
+      "external",
+      "inner"
+    ],
+    "answer": "D",
+    "explanation": "inner — 内心的、精神的"
+  },
+  {
+    "title": "Someone who actively searches for excitement is often called a thrill ______.",
+    "options": [
+      "seller",
+      "maker",
+      "keeper",
+      "seeker"
+    ],
+    "answer": "D",
+    "explanation": "seeker — 探索者、追求者"
+  },
+  {
+    "title": "California, Oregon and Washington lie on the ______ of the United States beside the Pacific Ocean.",
+    "options": [
+      "Atlantic Coast",
+      "West Coast",
+      "Gulf Coast",
+      "East Coast"
+    ],
+    "answer": "B",
+    "explanation": "West Coast — 美国西海岸"
+  },
+  {
+    "title": "She read the adventure story ______, eager to find out what happened next.",
+    "options": [
+      "reluctantly",
+      "avidly",
+      "indifferently",
+      "unwillingly"
+    ],
+    "answer": "B",
+    "explanation": "avidly — 热切地、急切地"
+  },
+  {
+    "title": "A native or resident of Boston is called a ______.",
+    "options": [
+      "Bostonian",
+      "Londoner",
+      "Berliner",
+      "Parisian"
+    ],
+    "answer": "A",
+    "explanation": "Bostonian — 波士顿人"
+  },
+  {
+    "title": "He experienced the adventure ______ by reading his sister's travel diary rather than going himself.",
+    "options": [
+      "personally",
+      "firsthand",
+      "directly",
+      "vicariously"
+    ],
+    "answer": "D",
+    "explanation": "vicariously — 通过他人间接体验地"
+  },
+  {
+    "title": "The children kept their eyes ______ the screen, unable to look away for a second.",
+    "options": [
+      "turned away from",
+      "hidden from",
+      "closed to",
+      "glued to"
+    ],
+    "answer": "D",
+    "explanation": "glued to — 目不转睛地盯着"
+  },
+  {
+    "title": "A feeling of ______ filled the room as everyone lost hope of success.",
+    "options": [
+      "delight",
+      "triumph",
+      "relief",
+      "gloom"
+    ],
+    "answer": "D",
+    "explanation": "gloom — 忧郁、绝望"
+  },
+  {
+    "title": "The sailors feared the approaching storm would spell their ______ and destroy the ship.",
+    "options": [
+      "fortune",
+      "salvation",
+      "doom",
+      "victory"
+    ],
+    "answer": "C",
+    "explanation": "doom — 厄运、劫数"
+  },
+  {
+    "title": "Despite all the talk of ______, the future turned out much brighter than the pessimists had predicted.",
+    "options": [
+      "gloom and doom",
+      "peace and quiet",
+      "hopes and dreams",
+      "fun and games"
+    ],
+    "answer": "A",
+    "explanation": "gloom and doom — 悲观沮丧、对前景的悲观情绪"
+  },
+  {
+    "title": "The international extreme sports event known for skateboarding and BMX competitions is called the ______.",
+    "options": [
+      "Commonwealth Games",
+      "Winter Olympics",
+      "Ryder Cup",
+      "X Games"
+    ],
+    "answer": "D",
+    "explanation": "X Games — 世界极限运动会"
+  },
+  {
+    "title": "The vacation ended ______ soon, and we wished we could stay another week.",
+    "options": [
+      "hardly ever",
+      "all too",
+      "never quite",
+      "not nearly"
+    ],
+    "answer": "B",
+    "explanation": "all too — 过于、实在太"
+  },
+  {
+    "title": "The only bridge was closed, ______ the need for a long detour.",
+    "options": [
+      "although",
+      "whereas",
+      "unless",
+      "hence"
+    ],
+    "answer": "D",
+    "explanation": "hence — 因此、所以"
+  },
+  {
+    "title": "Everyone must attend without ______, even the team captain.",
+    "options": [
+      "exception",
+      "permission",
+      "preparation",
+      "delay"
+    ],
+    "answer": "A",
+    "explanation": "exception — 例外"
+  },
+  {
+    "title": "The earthquake was a terrible ______ that destroyed thousands of homes.",
+    "options": [
+      "miracle",
+      "opportunity",
+      "blessing",
+      "calamity"
+    ],
+    "answer": "D",
+    "explanation": "calamity — 灾难、灾祸"
+  },
+  {
+    "title": "She finished in a ______ time, beating the previous world record by two seconds.",
+    "options": [
+      "slow-moving",
+      "second-best",
+      "below-average",
+      "record-breaking"
+    ],
+    "answer": "D",
+    "explanation": "record-breaking — 破纪录的"
+  },
+  {
+    "title": "The fire caused the complete ______ of the wooden building, leaving only ashes.",
+    "options": [
+      "construction",
+      "destruction",
+      "preservation",
+      "restoration"
+    ],
+    "answer": "B",
+    "explanation": "destruction — 破坏、毁灭"
+  },
+  {
+    "title": "Let's ______ you won a free trip tomorrow. Where would you go?",
+    "options": [
+      "tell",
+      "speak",
+      "talk",
+      "say"
+    ],
+    "answer": "D",
+    "explanation": "say — 假定说、比方说"
+  },
+  {
+    "title": "Drivers slowed down to ______ at the unusual sight, craning their necks for a better view.",
+    "options": [
+      "wink",
+      "smile",
+      "wave",
+      "rubberneck"
+    ],
+    "answer": "D",
+    "explanation": "rubberneck — 伸长脖子好奇地看"
+  }
+]
