@@ -26,7 +26,7 @@
 ## 目录结构
 
 ```text
-Project_12_meritocracy/
+Project_09_meritocracy/
 ├─ source/                         # 原始题库 JSON（npm run build:data 输入）
 ├─ public/
 │  ├─ index.html                   # 主站入口
@@ -35,6 +35,9 @@ Project_12_meritocracy/
 │  ├─ apps/                        # home / maogai / english / custom-bank
 │  ├─ data/                        # maogai.js / english.js / json
 │  └─ studio/                      # 题库工坊子路径（相对引用 ../shared/bank-store.js）
+├─ preview/                        # 已忽略于 .gitignore 的两个先行测试版独立 Git 仓库
+│  ├─ exam-quiz-hub/               # RoGent-Z/exam-quiz-hub（原 Project_08）
+│  └─ youji-bank-studio/           # RoGent-Z/youji-bank-studio（原 Project_10）
 ├─ scripts/                        # build-data.mjs & dev-server.mjs (127.0.0.1:4176)
 ├─ tests/                          # 全部 5 个测试文件（数据/核心/协议/静态/工坊）
 └─ .github/workflows/deploy.yml    # GitHub Pages 自动测试与部署
