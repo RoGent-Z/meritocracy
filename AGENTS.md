@@ -17,4 +17,4 @@
 ## 双仓发版约定（先行测试版 → 正式整合版）
 
 - **先行测试版（旧仓库）**：`Project_08_exam-quiz-hub`（`RoGent-Z/exam-quiz-hub`）与 `Project_10_youji-bank-studio`（`RoGent-Z/youji-bank-studio`）用于先行迭代与测试。
-- **正式整合版（本仓库）**：`Project_12_meritocracy`（`RoGent-Z/meritocracy`）每当旧仓库完成一个 **`0.n.0`** 大版本后，再把主站与题库工坊的改动同步合并到本仓库的一个 **`0.1.n`** 补丁版本（保持相对路径 `./studio/` / `../`、单一真源 `public/shared/bank-store.js`、原有存储键与 `?v=` 对齐，并跑通全部 33+ 测试）。
+- **正式整合版（本仓库）**：`Project_12_meritocracy`（`RoGent-Z/meritocracy`）每当旧仓库完成一个 **`0.n.0`** 大版本后，按同步次数顺延发布一个 **`0.1.x`** 小版本（例如旧仓下一个 `0.7.0` 对应本仓 `0.1.1`，再下次对应 `0.1.2`；保持相对路径 `./studio/` / `../`、单一真源 `public/shared/bank-store.js`、原有存储键与 `?v=` 对齐，并跑通全部 33+ 测试）。
