@@ -13,3 +13,8 @@
 - 界面严守极简扁平纸感规则：零阴影、零渐变、零毛玻璃、零 `999px` 胶囊圆角、零装饰 emoji、零多余说明文案。
 - 互跳链接保持相对路径（`./studio/` 与 `../`），共用 `public/shared/bank-store.js` 单一真源。
 - 每次发版同步更新 `package.json` 版本号与 `public/index.html`、`public/studio/index.html` 中全部 `?v=` 查询参数，并运行 `npm test`。
+
+## 双仓发版约定（先行测试版 → 正式整合版）
+
+- **先行测试版（旧仓库）**：`Project_08_exam-quiz-hub`（`RoGent-Z/exam-quiz-hub`）与 `Project_10_youji-bank-studio`（`RoGent-Z/youji-bank-studio`）用于先行迭代与测试。
+- **正式整合版（本仓库）**：`Project_12_meritocracy`（`RoGent-Z/meritocracy`）每当旧仓库完成一个 **`0.n.0`** 大版本后，再把主站与题库工坊的改动同步合并到本仓库的一个 **`0.1.n`** 补丁版本（保持相对路径 `./studio/` / `../`、单一真源 `public/shared/bank-store.js`、原有存储键与 `?v=` 对齐，并跑通全部 33+ 测试）。
