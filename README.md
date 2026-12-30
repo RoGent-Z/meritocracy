@@ -26,7 +26,7 @@
 ## 目录结构
 
 ```text
-Project_09_meritocracy/
+Project_06_meritocracy/
 ├─ source/                         # 原始题库 JSON（npm run build:data 输入）
 ├─ public/
 │  ├─ index.html                   # 主站入口

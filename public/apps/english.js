@@ -174,6 +174,7 @@
         index: ui.session.index,
         drafts: ui.session.drafts,
         results: ui.session.results,
+        optionOrders: ui.session.optionOrders || {},
       };
     }
     persist();
@@ -204,6 +205,7 @@
       index: 0,
       drafts: {},
       results: {},
+      optionOrders: Core.buildOptionOrders(built.items, Math.random),
     };
     saveActiveSession();
     ui.navOpen = false;
@@ -225,6 +227,7 @@
       index: 0,
       drafts: {},
       results: {},
+      optionOrders: Core.buildOptionOrders(list, Math.random),
     };
     saveActiveSession();
     ui.navOpen = false;
@@ -249,6 +252,7 @@
       index: Math.min(Math.max(0, saved.index || 0), validIds.length - 1),
       drafts: saved.drafts || {},
       results: saved.results || {},
+      optionOrders: saved.optionOrders && typeof saved.optionOrders === 'object' ? saved.optionOrders : {},
     };
     ui.navOpen = false;
     ui.view = 'quiz';
@@ -432,12 +436,13 @@
 
     var res = sess.results[q.id] || null;
     var draft = sess.drafts[q.id];
-    var optionKeys = Object.keys(q.options || {});
+    var optionKeys = Core.getOptionOrder(q, sess.optionOrders);
     var answeredCount = Object.keys(sess.results).length;
     var isLast = sess.index === sess.itemIds.length - 1;
 
     var optionsHtml = '<div class="options-list">' +
-      optionKeys.map(function (key) {
+      optionKeys.map(function (key, pos) {
+        var displayKey = String.fromCharCode(65 + pos);
         var isSelected = draft === key;
         var cls = 'option-btn';
         var disabled = '';
@@ -450,7 +455,7 @@
         }
         return (
           '<button type="button" class="' + cls + '" data-option="' + key + '"' + disabled + '>' +
-            '<span class="option-key is-single">' + key + '</span>' +
+            '<span class="option-key is-single">' + displayKey + '</span>' +
             '<span class="option-text en-option-word">' + Core.escapeHtml(q.options[key]) + '</span>' +
           '</button>'
         );
@@ -934,7 +939,7 @@
     if (e.key === 'ArrowRight') { e.preventDefault(); moveQuestion(1); return; }
     if (e.key === 'Enter') { e.preventDefault(); moveQuestion(1); return; }
     if (!ui.session.results[q.id]) {
-      var keys = Object.keys(q.options || {});
+      var keys = Core.getOptionOrder(q, ui.session.optionOrders);
       var k = e.key.toUpperCase();
       var idx = /^[1-4]$/.test(k) ? Number(k) - 1 : (/^[A-D]$/.test(k) ? k.charCodeAt(0) - 65 : -1);
       if (idx >= 0 && idx < keys.length) {

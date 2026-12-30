@@ -655,3 +655,47 @@ test('sequenceQuizItems is order-only and enforces warmup, concept interleaving,
   assert.ok(cliffMaxStreak(seqCliffF) <= 3, `Expected ESFP max hard streak <= 3, got ${cliffMaxStreak(seqCliffF)}`);
   assert.ok(cliffMaxStreak(seqCliffN) <= 3, `Expected neutral max hard streak <= 3, got ${cliffMaxStreak(seqCliffN)}`);
 });
+
+test('option shuffling applies to single and multi, skips judge and order-sensitive options, and maps display letters accurately', () => {
+  const makeRng = (seed) => {
+    let s = seed >>> 0;
+    return () => { s = (s * 1664525 + 1013904223) >>> 0; return s / 0x100000000; };
+  };
+  const qSingle = { id: 's1', type: 'single', options: { A: '甲', B: '乙', C: '丙', D: '丁' }, answer: 'C' };
+  const qMulti5 = { id: 'm1', type: 'multi', options: { A: '一', B: '二', C: '三', D: '四', E: '五' }, answer: 'CE' };
+  const qJudge = { id: 'j1', type: 'judge', options: { A: '正确', B: '错误' }, answer: 'A' };
+  const qAbove = { id: 's2', type: 'single', options: { A: '一', B: '二', C: '三', D: '以上都对' }, answer: 'D' };
+  const qRef = { id: 's3', type: 'single', options: { A: '一', B: '二', C: 'A和B', D: '均不对' }, answer: 'C' };
+  const qPercent = { id: 'm2', type: 'multi', options: { A: '反对外来', B: '民族独立', C: '民族风格', D: '为90%以上的工农服务' }, answer: 'BC' };
+
+  assert.equal(Core.shouldShuffleOptions(qSingle), true);
+  assert.equal(Core.shouldShuffleOptions(qMulti5), true);
+  assert.equal(Core.shouldShuffleOptions(qPercent), true, '90%以上的 should still shuffle');
+  assert.equal(Core.shouldShuffleOptions(qJudge), false, 'Judge must keep A=正确, B=错误');
+  assert.equal(Core.shouldShuffleOptions(qAbove), false, '以上都对 must stay unshuffled');
+  assert.equal(Core.shouldShuffleOptions(qRef), false, 'A和B/均不对 must stay unshuffled');
+
+  const orders = Core.buildOptionOrders([qSingle, qMulti5, qJudge, qAbove, qRef, qPercent], makeRng(7));
+  assert.ok(Array.isArray(orders.s1) && orders.s1.length === 4);
+  assert.deepEqual([...orders.s1].sort(), ['A', 'B', 'C', 'D']);
+  assert.ok(Array.isArray(orders.m1) && orders.m1.length === 5);
+  assert.deepEqual([...orders.m1].sort(), ['A', 'B', 'C', 'D', 'E']);
+  assert.equal(orders.j1, undefined);
+  assert.equal(orders.s2, undefined);
+  assert.equal(orders.s3, undefined);
+
+  // Confirm shuffling actually changes order across seeds
+  const ordersAlt = Core.buildOptionOrders([qSingle], makeRng(42));
+  assert.ok(orders.s1.join('') !== 'ABCD' || ordersAlt.s1.join('') !== 'ABCD', 'Options must shuffle away from canonical ABCD');
+
+  // Legacy / corrupt saved orders safely fall back to canonical order
+  assert.deepEqual([...Core.getOptionOrder(qSingle, null)], ['A', 'B', 'C', 'D']);
+  assert.deepEqual([...Core.getOptionOrder(qSingle, { s1: ['A', 'A', 'B', 'C'] })], ['A', 'B', 'C', 'D']);
+  assert.deepEqual([...Core.getOptionOrder(qSingle, { s1: ['A', 'B'] })], ['A', 'B', 'C', 'D']);
+
+  // Canonical answer maps cleanly to displayed letters
+  const fixedOrder = ['C', 'E', 'A', 'B', 'D'];
+  assert.equal(Core.mapCanonicalKeysToDisplay('CE', fixedOrder), 'AB');
+  assert.equal(Core.mapCanonicalKeysToDisplay('DA', fixedOrder), 'CE');
+  assert.equal(Core.mapCanonicalKeysToDisplay('B', ['C', 'A', 'D', 'B']), 'D');
+});

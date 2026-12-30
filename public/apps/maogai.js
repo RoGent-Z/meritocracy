@@ -213,6 +213,7 @@
         index: ui.session.index,
         drafts: ui.session.drafts,
         results: ui.session.results,
+        optionOrders: ui.session.optionOrders || {},
       };
     }
     persist();
@@ -235,6 +236,7 @@
       index: 0,
       drafts: {},
       results: {},
+      optionOrders: Core.buildOptionOrders(built.items, Math.random),
     };
     saveActiveSession();
     ui.navOpen = false;
@@ -258,6 +260,7 @@
       index: 0,
       drafts: {},
       results: {},
+      optionOrders: Core.buildOptionOrders(list, Math.random),
     };
     saveActiveSession();
     ui.navOpen = false;
@@ -284,6 +287,7 @@
       index: Math.min(Math.max(0, saved.index || 0), validIds.length - 1),
       drafts: saved.drafts || {},
       results: saved.results || {},
+      optionOrders: saved.optionOrders && typeof saved.optionOrders === 'object' ? saved.optionOrders : {},
     };
     ui.navOpen = false;
     ui.view = 'quiz';
@@ -498,12 +502,13 @@
     var draft = sess.drafts[q.id];
     var isMulti = q.type === 'multi';
     var selectedArr = Array.isArray(draft) ? draft : (draft ? [draft] : []);
-    var optionKeys = Object.keys(q.options || {});
+    var optionKeys = Core.getOptionOrder(q, sess.optionOrders);
     var answeredCount = Object.keys(sess.results).length;
     var isLast = sess.index === sess.itemIds.length - 1;
 
     var optionsHtml = '<div class="options-list">' +
-      optionKeys.map(function (key) {
+      optionKeys.map(function (key, pos) {
+        var displayKey = String.fromCharCode(65 + pos);
         var isSelected = selectedArr.indexOf(key) !== -1;
         var cls = 'option-btn';
         var disabled = '';
@@ -518,7 +523,7 @@
         }
         return (
           '<button type="button" class="' + cls + '" data-option="' + key + '"' + disabled + '>' +
-            '<span class="option-key ' + (isMulti ? 'is-multi' : 'is-single') + '">' + key + '</span>' +
+            '<span class="option-key ' + (isMulti ? 'is-multi' : 'is-single') + '">' + displayKey + '</span>' +
             '<span class="option-text">' + Core.escapeHtml(q.options[key]) + '</span>' +
           '</button>'
         );
@@ -533,9 +538,14 @@
 
     var feedbackHtml = '';
     if (res) {
+      var displayAns = Core.mapCanonicalKeysToDisplay(q.answer, optionKeys);
+      var displayAnsTexts = displayAns.split('').map(function (dk) {
+        var orig = optionKeys[dk.charCodeAt(0) - 65];
+        return orig ? q.options[orig] : '';
+      }).filter(Boolean).join('；');
       var ansLabel = q.type === 'judge'
         ? q.options[q.answer]
-        : q.answer + '（' + q.answer.split('').map(function (k) { return q.options[k]; }).join('；') + '）';
+        : displayAns + '（' + displayAnsTexts + '）';
       feedbackHtml =
         '<div class="feedback-box ' + (res.isCorrect ? 'is-ok' : 'is-bad') + '">' +
           '<div class="feedback-head">' +
@@ -658,7 +668,9 @@
             ? q.options[q.answer]
             : q.answer + '（' + q.answer.split('').map(function (k) { return q.options[k]; }).join('；') + '）';
           var userStr = res.answered
-            ? (q.type === 'judge' ? (q.options[res.userAnswer] || res.userAnswer) : res.userAnswer)
+            ? (q.type === 'judge'
+                ? (q.options[res.userAnswer] || res.userAnswer)
+                : res.userAnswer + '（' + res.userAnswer.split('').map(function (k) { return q.options[k]; }).filter(Boolean).join('；') + '）')
             : '未作答';
           return (
             '<div class="browse-item">' +
@@ -1142,7 +1154,7 @@
       return;
     }
     if (!ui.session.results[q.id]) {
-      var keys = Object.keys(q.options || {});
+      var keys = Core.getOptionOrder(q, ui.session.optionOrders);
       var k = e.key.toUpperCase();
       var idx = /^[1-5]$/.test(k) ? Number(k) - 1 : (/^[A-E]$/.test(k) ? k.charCodeAt(0) - 65 : -1);
       if (idx >= 0 && idx < keys.length) {

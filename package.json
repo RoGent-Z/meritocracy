@@ -1,6 +1,6 @@
 {
   "name": "meritocracy",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "private": true,
   "description": "Unified meritocracy study platform combining 优绩主义 (exam-quiz-hub v0.6.6) and 题库工坊 (youji-bank-studio v0.1.10).",
   "type": "module",

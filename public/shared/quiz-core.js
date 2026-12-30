@@ -1255,6 +1255,65 @@
       .replace(/'/g, '&#39;');
   }
 
+  var DISPLAY_LETTERS = ['A', 'B', 'C', 'D', 'E', 'F', 'G', 'H'];
+  var ORDER_SENSITIVE_OPTION_RE = /(?:以上(?:都|均|全|选项|各项|说法|表述|答案)|上述(?:都|均|全|各项|说法|表述)|均(?:正确|错误|不对|不是|为)|都(?:正确|错误|不对|不是)|全部(?:正确|错误|不对)|皆(?:正确|是|非|不对)|[A-F]\s*[和与及、\/]\s*[A-F]|前[一二三两]项|后[一二三两]项|仅[A-F](?:项|选项)?)/;
+
+  function shouldShuffleOptions(q) {
+    if (!q || (q.type !== 'single' && q.type !== 'multi')) return false;
+    var keys = Object.keys(q.options || {});
+    if (keys.length < 2) return false;
+    for (var i = 0; i < keys.length; i++) {
+      var text = String(q.options[keys[i]] == null ? '' : q.options[keys[i]]);
+      if (ORDER_SENSITIVE_OPTION_RE.test(text)) return false;
+    }
+    return true;
+  }
+
+  function buildOptionOrders(items, rng) {
+    var orders = {};
+    var list = Array.isArray(items) ? items : [];
+    for (var i = 0; i < list.length; i++) {
+      var q = list[i];
+      if (!q || !q.id) continue;
+      if (shouldShuffleOptions(q)) {
+        orders[q.id] = shuffleArray(Object.keys(q.options || {}), rng);
+      }
+    }
+    return orders;
+  }
+
+  function getOptionOrder(q, optionOrders) {
+    var canonical = Object.keys((q && q.options) || {});
+    var saved = optionOrders && q && optionOrders[q.id];
+    if (!Array.isArray(saved) || saved.length !== canonical.length) return canonical;
+    var seen = Object.create(null);
+    for (var i = 0; i < saved.length; i++) {
+      var k = saved[i];
+      if (!q.options || !Object.prototype.hasOwnProperty.call(q.options, k) || seen[k]) {
+        return canonical;
+      }
+      seen[k] = true;
+    }
+    return saved;
+  }
+
+  function mapCanonicalKeysToDisplay(canonicalKeys, optionOrder) {
+    var raw = normalizeAnswerLetters(canonicalKeys);
+    if (!raw) return '';
+    var order = Array.isArray(optionOrder) ? optionOrder : [];
+    var mapped = [];
+    for (var i = 0; i < raw.length; i++) {
+      var idx = order.indexOf(raw[i]);
+      if (idx !== -1 && idx < DISPLAY_LETTERS.length) {
+        mapped.push(DISPLAY_LETTERS[idx]);
+      } else {
+        mapped.push(raw[i]);
+      }
+    }
+    mapped.sort();
+    return mapped.join('');
+  }
+
   var api = {
     STORAGE_PREFIX: STORAGE_PREFIX,
     THEME_KEY: THEME_KEY,
@@ -1300,6 +1359,10 @@
     computeGroupMastery: computeGroupMastery,
     getWeakestGroups: getWeakestGroups,
     shuffleArray: shuffleArray,
+    shouldShuffleOptions: shouldShuffleOptions,
+    buildOptionOrders: buildOptionOrders,
+    getOptionOrder: getOptionOrder,
+    mapCanonicalKeysToDisplay: mapCanonicalKeysToDisplay,
     splitEssayPoints: splitEssayPoints,
     formatWeight: formatWeight,
     escapeHtml: escapeHtml,
